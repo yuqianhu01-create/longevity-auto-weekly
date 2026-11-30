@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T09:31:44.265728+00:00",
+  "generatedAt": "2026-11-30T10:18:46.956309+00:00",
   "reports": [
     {
       "entry": {
@@ -21143,6 +21143,1135 @@
           }
         ],
         "publishedAt": "2026-11-23T09:31:44.265728+00:00"
+      }
+    },
+    {
+      "entry": {
+        "id": "2026-W49-auto-202611301018",
+        "week": "2026-W49",
+        "issue": 49,
+        "issueLabel": "第49期",
+        "status": "published",
+        "path": "published/2026-W49-auto-202611301018.json",
+        "generatedAt": "2026-11-30T10:18:46.956309+00:00",
+        "publishedAt": "2026-11-30T10:18:46.956309+00:00"
+      },
+      "report": {
+        "schemaVersion": 1,
+        "week": "2026-W49",
+        "issue": 49,
+        "issueLabel": "第49期",
+        "status": "published",
+        "period": {
+          "from": "2026-11-30",
+          "to": "2026-12-06"
+        },
+        "generatedAt": "2026-11-30T10:18:46.956309+00:00",
+        "judgement": "自动采集、自动去重、自动分类和自动发布；读者只需浏览正式周报并提取有用信息。",
+        "opportunities": [],
+        "risks": [],
+        "actions": [],
+        "moduleOrder": [
+          "academic-frontier",
+          "industry-progress",
+          "health-food-competitors",
+          "food-ingredients",
+          "ai-applications"
+        ],
+        "items": [
+          {
+            "id": "crossref-jointlight-human-centric-video-relighting-with-asynchronous-rgb-irrad",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+            "titleZh": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+            "url": "https://doi.org/10.1145/3829340.3842252",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1145/3829340.3842252"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1145/3829340.3842252",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967772+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-more-human-augustine-on-lucretia-and-the-sister-of-the-horatii-in",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "More Human: Augustine on Lucretia and the Sister of the Horatii in\n                    <i>City of God</i>",
+            "titleZh": "More Human: Augustine on Lucretia and the Sister of the Horatii in\n                    <i>City of God</i>",
+            "url": "https://doi.org/10.1515/9783111351520-007",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1515/9783111351520-007"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：More Human: Augustine on Lucretia and the Sister of the Horatii in\n                    <i>City of God</i>",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：More Human: Augustine on Lucretia and the Sister of the Horatii in\n                    <i>City of God</i>",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1515/9783111351520-007",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967806+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-educational-effects-of-the-extracurricular-writing-an-autobiography",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Educational Effects of the Extracurricular   “Writing an Autobiography Together” Program",
+            "titleZh": "Educational Effects of the Extracurricular   “Writing an Autobiography Together” Program",
+            "url": "https://doi.org/10.54913/hn.2026.7.3.761",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.54913/hn.2026.7.3.761"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：Educational Effects of the Extracurricular   “Writing an Autobiography Together” Program",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Educational Effects of the Extracurricular   “Writing an Autobiography Together” Program",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.54913/hn.2026.7.3.761",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967835+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-trends-in-the-korean-language-examination-for-grade-9-civil-service-re",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Trends in the Korean Language Examination for Grade 9 Civil Service Recruitment and Recommendations for Improvement - Focusing on the 2025-2026 Written Exam -",
+            "titleZh": "Trends in the Korean Language Examination for Grade 9 Civil Service Recruitment and Recommendations for Improvement - Focusing on the 2025-2026 Written Exam -",
+            "url": "https://doi.org/10.54913/hn.2026.7.3.693",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.54913/hn.2026.7.3.693"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：Trends in the Korean Language Examination for Grade 9 Civil Service Recruitment and Recommendations for Improvement - Focusing on the 2025-2026 Written Exam -",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Trends in the Korean Language Examination for Grade 9 Civil Service Recruitment and Recommendations for Improvement - Focusing on the 2025-2026 Written Exam -",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.54913/hn.2026.7.3.693",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967862+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-human-or-ai-recommendations-how-material-versus-experiential-consumpt",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Human or AI recommendations? How material versus experiential consumption shapes recommendation adoption",
+            "titleZh": "Human or AI recommendations? How material versus experiential consumption shapes recommendation adoption",
+            "url": "https://doi.org/10.1108/ejm-08-2025-0628",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1108/ejm-08-2025-0628"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：Human or AI recommendations? How material versus experiential consumption shapes recommendation adoption",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Human or AI recommendations? How material versus experiential consumption shapes recommendation adoption",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1108/ejm-08-2025-0628",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967882+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-introduction",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Introduction",
+            "titleZh": "Introduction",
+            "url": "https://doi.org/10.1017/9781009740968.001",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1017/9781009740968.001"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：Introduction",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Introduction",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1017/9781009740968.001",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967961+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-conclusion",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Conclusion",
+            "titleZh": "Conclusion",
+            "url": "https://doi.org/10.1017/9781009740968.009",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1017/9781009740968.009"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：Conclusion",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Conclusion",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1017/9781009740968.009",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967974+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-effect-of-deep-cryogenic-treatment-on-microstructure-and-mechanical-pr",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Effect of Deep Cryogenic Treatment on Microstructure and Mechanical Properties of Directed Energy Deposited AISI M4 Tool Steel",
+            "titleZh": "Effect of Deep Cryogenic Treatment on Microstructure and Mechanical Properties of Directed Energy Deposited AISI M4 Tool Steel",
+            "url": "https://doi.org/10.14775/ksmpe.2026.25.11.116",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.14775/ksmpe.2026.25.11.116"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-11-30 收录/发布：Effect of Deep Cryogenic Treatment on Microstructure and Mechanical Properties of Directed Energy Deposited AISI M4 Tool Steel",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Effect of Deep Cryogenic Treatment on Microstructure and Mechanical Properties of Directed Energy Deposited AISI M4 Tool Steel",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.14775/ksmpe.2026.25.11.116",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968000+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-co-designing-and-evaluating-additional-mothers-and-babies-program-cont",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "industry-progress"
+            ],
+            "primaryModuleId": "industry-progress",
+            "titleOriginal": "Co-Designing and Evaluating Additional Mothers and Babies Program Content for Expectant and New Parents of Children With Down Syndrome",
+            "titleZh": "Co-Designing and Evaluating Additional Mothers and Babies Program Content for Expectant and New Parents of Children With Down Syndrome",
+            "url": "https://clinicaltrials.gov/study/NCT07469176",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07469176"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-27 收录/发布：Co-Designing and Evaluating Additional Mothers and Babies Program Content for Expectant and New Parents of Children With Down Syndrome",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "提取原料名称、剂量、规范、安全性和人体证据设计，判断是否值得进入原料库：Co-Designing and Evaluating Additional Mothers and Babies Program Content for Expectant and New Parents of Children With Down Syndrome",
+            "recommendedAction": "整理原料名、适用人群、剂量、法规状态和证据设计，标注是否可进入后续深挖。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07469176",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968563+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "food-ingredients"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-tenecteplase-or-reteplase-as-bridging-thrombolysis-before-thrombectomy",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "industry-progress"
+            ],
+            "primaryModuleId": "industry-progress",
+            "titleOriginal": "Tenecteplase or Reteplase as Bridging Thrombolysis Before Thrombectomy in Acute Ischemic Cerebrovascular Events",
+            "titleZh": "Tenecteplase or Reteplase as Bridging Thrombolysis Before Thrombectomy in Acute Ischemic Cerebrovascular Events",
+            "url": "https://clinicaltrials.gov/study/NCT07748039",
+            "publishedAt": "2026-11-24T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07748039"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-24 收录/发布：Tenecteplase or Reteplase as Bridging Thrombolysis Before Thrombectomy in Acute Ischemic Cerebrovascular Events",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.8,
+              "actionability": 8.4
+            },
+            "significance": "提取原料名称、剂量、规范、安全性和人体证据设计，判断是否值得进入原料库：Tenecteplase or Reteplase as Bridging Thrombolysis Before Thrombectomy in Acute Ischemic Cerebrovascular Events",
+            "recommendedAction": "整理原料名、适用人群、剂量、法规状态和证据设计，标注是否可进入后续深挖。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07748039",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968050+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "food-ingredients"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-relugolix-in-patients-with-high-risk-localized-or-locally-advanced-pr",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "industry-progress"
+            ],
+            "primaryModuleId": "industry-progress",
+            "titleOriginal": "Relugolix in Patients With High-risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy.",
+            "titleZh": "Relugolix in Patients With High-risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy.",
+            "url": "https://clinicaltrials.gov/study/NCT07927777",
+            "publishedAt": "2026-11-16T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07927777"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-16 收录/发布：Relugolix in Patients With High-risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy.",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.3,
+              "actionability": 8.4
+            },
+            "significance": "提取原料名称、剂量、规范、安全性和人体证据设计，判断是否值得进入原料库：Relugolix in Patients With High-risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy.",
+            "recommendedAction": "整理原料名、适用人群、剂量、法规状态和证据设计，标注是否可进入后续深挖。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07927777",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968426+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "food-ingredients"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-blast-mrd-aml-1-blockade-of-pd-1-added-to-standard-therapy-to-target",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "BLAST MRD AML-1: BLockade of PD-1 Added to Standard Therapy to Target Measurable Residual Disease in Acute Myeloid Leukemia 1- A Randomized Phase 2 Study of Anti-PD-1 Pembrolizumab in Combination With Intensive Chemotherapy as Frontline Therapy in Patients With Acute Myeloid Leukemia",
+            "titleZh": "BLAST MRD AML-1: BLockade of PD-1 Added to Standard Therapy to Target Measurable Residual Disease in Acute Myeloid Leukemia 1- A Randomized Phase 2 Study of Anti-PD-1 Pembrolizumab in Combination With Intensive Chemotherapy as Frontline Therapy in Patients With Acute Myeloid Leukemia",
+            "url": "https://clinicaltrials.gov/study/NCT04214249",
+            "publishedAt": "2026-11-18T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT04214249"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-18 收录/发布：BLAST MRD AML-1: BLockade of PD-1 Added to Standard Therapy to Target Measurable Residual Disease in Acute Myeloid Leukemia 1- A Randomized Phase 2 Study of Anti-PD-1 Pembrolizumab in Combination With Intensive Chemotherapy as Frontline Therapy in Patients With Acute Myeloid Leukemia",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.4,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：BLAST MRD AML-1: BLockade of PD-1 Added to Standard Therapy to Target Measurable Residual Disease in Acute Myeloid Leukemia 1- A Randomized Phase 2 Study of Anti-PD-1 Pembrolizumab in Combination With Intensive Chemotherapy as Frontline Therapy in Patients With Acute Myeloid Leukemia",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT04214249",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968655+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-immunogenicity-of-the-9-valent-human-papillomavirus-recombinant-vaccin",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Immunogenicity of the 9-Valent Human Papillomavirus Recombinant Vaccine in People With Idiopathic CD4 T Cell Lymphocytopenia",
+            "titleZh": "Immunogenicity of the 9-Valent Human Papillomavirus Recombinant Vaccine in People With Idiopathic CD4 T Cell Lymphocytopenia",
+            "url": "https://clinicaltrials.gov/study/NCT03519464",
+            "publishedAt": "2026-11-17T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT03519464"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-17 收录/发布：Immunogenicity of the 9-Valent Human Papillomavirus Recombinant Vaccine in People With Idiopathic CD4 T Cell Lymphocytopenia",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.3,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Immunogenicity of the 9-Valent Human Papillomavirus Recombinant Vaccine in People With Idiopathic CD4 T Cell Lymphocytopenia",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT03519464",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968488+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-invasion-speed-of-cell-populations-with-phase-dependent-motility-and-v",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Invasion speed of cell populations with phase-dependent motility and variable cell-cycle times",
+            "titleZh": "Invasion speed of cell populations with phase-dependent motility and variable cell-cycle times",
+            "url": "http://arxiv.org/abs/2611.37766v1",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2611.37766v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-11-27 收录/发布：Invasion speed of cell populations with phase-dependent motility and variable cell-cycle times",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Invasion speed of cell populations with phase-dependent motility and variable cell-cycle times",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2611.37766v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967897+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-human-steered-recursive-improvement-in-a-month-long-virtual-cell-resea",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+            "titleZh": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+            "url": "http://arxiv.org/abs/2611.37759v1",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2611.37759v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-11-27 收录/发布：Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2611.37759v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967911+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-critical-model-lifecycle-dependency-for-scientific-progress",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Critical Model Lifecycle Dependency for Scientific Progress",
+            "titleZh": "Critical Model Lifecycle Dependency for Scientific Progress",
+            "url": "http://arxiv.org/abs/2611.37612v1",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2611.37612v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-11-27 收录/发布：Critical Model Lifecycle Dependency for Scientific Progress",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Critical Model Lifecycle Dependency for Scientific Progress",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2611.37612v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967922+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-from-denial-to-detour-how-recovery-hints-enable-authorization-bypass",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+            "titleZh": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+            "url": "http://arxiv.org/abs/2611.37500v1",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2611.37500v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-11-27 收录/发布：From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2611.37500v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967935+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-cytocoscientist-within-task-recursive-self-improvement-for-autonomous",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+            "titleZh": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+            "url": "http://arxiv.org/abs/2611.37495v1",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2611.37495v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-11-27 收录/发布：CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2611.37495v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.967947+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-bowerbird-evolving-and-internalizing-behavioral-strategies-for-long-h",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+            "titleZh": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+            "url": "http://arxiv.org/abs/2611.37943v1",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2611.37943v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-11-27 收录/发布：Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2611.37943v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-11-30T10:18:46.968062+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          }
+        ],
+        "topItemIds": [
+          "clinicaltrials-gov-co-designing-and-evaluating-additional-mothers-and-babies-program-cont",
+          "crossref-jointlight-human-centric-video-relighting-with-asynchronous-rgb-irrad",
+          "crossref-more-human-augustine-on-lucretia-and-the-sister-of-the-horatii-in",
+          "crossref-educational-effects-of-the-extracurricular-writing-an-autobiography",
+          "crossref-trends-in-the-korean-language-examination-for-grade-9-civil-service-re",
+          "crossref-human-or-ai-recommendations-how-material-versus-experiential-consumpt",
+          "crossref-introduction",
+          "crossref-conclusion",
+          "crossref-effect-of-deep-cryogenic-treatment-on-microstructure-and-mechanical-pr",
+          "clinicaltrials-gov-tenecteplase-or-reteplase-as-bridging-thrombolysis-before-thrombectomy"
+        ],
+        "coverage": [
+          {
+            "sourceId": "automated-weekly-pipeline",
+            "status": "ok",
+            "attempts": 1,
+            "checkedAt": "2026-11-30T10:18:46.956309+00:00",
+            "itemCount": 19,
+            "recordErrors": 0,
+            "pageErrors": 0,
+            "recencyWindowDays": 14
+          }
+        ],
+        "publishedAt": "2026-11-30T10:18:46.956309+00:00"
       }
     }
   ]

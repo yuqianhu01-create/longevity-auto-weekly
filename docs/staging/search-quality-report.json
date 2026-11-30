@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T09:31:44.213183+00:00",
+  "generatedAt": "2026-11-30T10:18:46.919552+00:00",
   "searchTaskCount": 348,
-  "candidateCount": 256,
+  "candidateCount": 264,
   "discoveryWindowDays": 14,
   "searchPlanQuality": {
     "missingSearchUrls": [],
@@ -28,218 +28,218 @@
     }
   },
   "candidateRecency": {
-    "datedCandidateCount": 254,
-    "staleCandidateCount": 180,
+    "datedCandidateCount": 259,
+    "staleCandidateCount": 185,
     "staleCandidates": [
       {
-        "id": "pubmed-a-single-cell-aging-phenotypic-index-from-nanosensor-chemical-cytometr",
-        "publishedAt": "2026-Nov-22",
-        "ageDays": 21,
-        "title": "A Single-Cell Aging Phenotypic Index From Nanosensor Chemical Cytometry Associated With Therapeutic Potency.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43068896/"
+        "id": "pubmed-effects-of-a-24-week-resistance-exercise-programme-on-brain-amyloid-an",
+        "publishedAt": "2026-Nov-27",
+        "ageDays": 28,
+        "title": "Effects of a 24-week resistance exercise programme on brain amyloid and Alzheimer's disease blood-based biomarkers: the AGUEDA randomised controlled trial.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103786/"
       },
       {
-        "id": "pubmed-cellular-senescence-as-a-multiorgan-driver-of-diabetes-associated-card",
-        "publishedAt": "2026-Nov-21",
-        "ageDays": 21,
-        "title": "Cellular Senescence as a Multiorgan Driver of Diabetes-Associated Cardiovascular and Kidney Disease.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43067532/"
+        "id": "pubmed-genomic-stratification-reveals-kdm6a-alterations-as-a-novel-prognostic",
+        "publishedAt": "2026-Nov-27",
+        "ageDays": 28,
+        "title": "Genomic stratification reveals KDM6A alterations as a novel prognostic biomarker in biliary tract cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43102628/"
       },
       {
-        "id": "pubmed-uncovering-the-genetic-architecture-of-optic-nerve-integrity-estimates",
-        "publishedAt": "2026-Nov-21",
-        "ageDays": 21,
-        "title": "Uncovering the genetic architecture of optic nerve integrity estimates through genome-wide association study meta-analyses.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43067070/"
+        "id": "pubmed-relative-tracer-delivery-from-18-f-mk6240-pet-imaging-as-a-perfusion",
+        "publishedAt": "2026-Nov-27",
+        "ageDays": 28,
+        "title": "Relative tracer delivery from [(18)F]MK6240 PET imaging as a perfusion-sensitive biomarker across aging and clinically defined cognitive impairment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43102606/"
       },
       {
-        "id": "pubmed-the-association-between-physical-activity-and-higher-corticolimbic-syn",
-        "publishedAt": "2026-Nov-20",
-        "ageDays": 21,
-        "title": "The Association between Physical Activity and Higher Corticolimbic Synaptic Density is Independent of Body Mass Index.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43064241/"
+        "id": "pubmed-whole-genome-bisulfite-sequencing-reveals-dna-methylation-and-regulato",
+        "publishedAt": "2026-Nov-26",
+        "ageDays": 28,
+        "title": "Whole-genome bisulfite sequencing reveals DNA methylation and regulatory variant landscapes in de novo Parkinson's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098093/"
       },
       {
-        "id": "pubmed-fermented-foods-target-multiple-hallmarks-of-aging-to-promote-healthy",
-        "publishedAt": "2026-Nov-20",
-        "ageDays": 21,
-        "title": "Fermented Foods Target Multiple Hallmarks of Aging to Promote Healthy Longevity.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43064202/"
+        "id": "clinicaltrials-gov-effect-of-extra-virgin-olive-oil-consumption-on-the-occurrence-of-card",
+        "publishedAt": "2026-08-12",
+        "ageDays": 110,
+        "title": "Effect of Extra Virgin Olive Oil Consumption on the Occurrence of Cardiovascular Events in Population Living With HIV",
+        "url": "https://clinicaltrials.gov/study/NCT07761819"
       },
       {
-        "id": "clinicaltrials-gov-pilot-study-of-a-dietary-intervention-based-upon-advanced-glycation-en",
-        "publishedAt": "2011-11-23",
-        "ageDays": 5479,
-        "title": "Pilot Study of a Dietary Intervention Based Upon Advanced Glycation End Products",
-        "url": "https://clinicaltrials.gov/study/NCT01402973"
+        "id": "clinicaltrials-gov-the-effect-of-blueberry-supplementation-on-cognitive-functioning-in-ol",
+        "publishedAt": "2025-09-12",
+        "ageDays": 444,
+        "title": "The Effect of Blueberry Supplementation on Cognitive Functioning in Older Adults",
+        "url": "https://clinicaltrials.gov/study/NCT07170943"
       },
       {
-        "id": "clinicaltrials-gov-exploring-how-osteopathic-manipulative-treatment-may-affect-spinal-flu",
-        "publishedAt": "2026-06-05",
-        "ageDays": 171,
-        "title": "Exploring How Osteopathic Manipulative Treatment May Affect Spinal Fluid Flow: An MRI Study",
-        "url": "https://clinicaltrials.gov/study/NCT07629765"
+        "id": "clinicaltrials-gov-early-detection-of-vascular-dysfunction-using-biomarkers-from-lagrangi",
+        "publishedAt": "2025-07-02",
+        "ageDays": 516,
+        "title": "Early Detection of Vascular Dysfunction Using Biomarkers From Lagrangian Carotid Strain Imaging",
+        "url": "https://clinicaltrials.gov/study/NCT04632485"
       },
       {
-        "id": "clinicaltrials-gov-mitophagy-and-autophagy-in-elderly-subjects",
-        "publishedAt": "2016-08-01",
-        "ageDays": 3766,
-        "title": "Mitophagy and Autophagy in Elderly Subjects",
-        "url": "https://clinicaltrials.gov/study/NCT02472340"
+        "id": "clinicaltrials-gov-lifestyle-intervention-trial-in-obese-elderly",
+        "publishedAt": "2020-01-22",
+        "ageDays": 2504,
+        "title": "Lifestyle Intervention Trial in Obese Elderly",
+        "url": "https://clinicaltrials.gov/study/NCT01065636"
       },
       {
-        "id": "clinicaltrials-gov-msflash-02-interventions-for-relief-of-menopausal-symptoms-a-3-by-2",
-        "publishedAt": "2014-08-22",
-        "ageDays": 4476,
-        "title": "MsFLASH-02: Interventions for Relief of Menopausal Symptoms: A 3-by-2 Factorial Design Examining Yoga, Exercise, and Omega-3 Supplementation",
-        "url": "https://clinicaltrials.gov/study/NCT01178892"
+        "id": "clinicaltrials-gov-analysis-of-the-postprandial-effects-of-a-vegetable-protein-mixture-ri",
+        "publishedAt": "2026-08-05",
+        "ageDays": 117,
+        "title": "Analysis of the Postprandial Effects of a Vegetable Protein Mixture Rich in Arginine, Cysteine and Leucine on Endothelial Dysfunction and Inflammation at Low Noise in Elderly People With Cardiometabolic Risk",
+        "url": "https://clinicaltrials.gov/study/NCT04923555"
       },
       {
-        "id": "clinicaltrials-gov-immunosenescence-and-hepatitis-b-virus-hbv-vaccine-efficacy-in-chron",
-        "publishedAt": "2018-04-05",
-        "ageDays": 3154,
-        "title": "Immunosenescence and Hepatitis B Virus (HBV) Vaccine Efficacy in Chronic Renal Disease Patient",
-        "url": "https://clinicaltrials.gov/study/NCT02375711"
+        "id": "clinicaltrials-gov-efficacy-of-a-hydrolyzed-chicken-collagen-type-ii-in-alleviating-joint",
+        "publishedAt": "2021-07-08",
+        "ageDays": 1971,
+        "title": "Efficacy of a Hydrolyzed Chicken Collagen Type II in Alleviating Joint Discomfort",
+        "url": "https://clinicaltrials.gov/study/NCT04955353"
       },
       {
-        "id": "clinicaltrials-gov-ginger-pd-ginger-as-a-modifier-of-ghrelin-levels-and-gut-function-in",
-        "publishedAt": "2026-10-21",
-        "ageDays": 33,
-        "title": "Ginger-PD: Ginger as a Modifier of Ghrelin Levels and Gut Function in Parkinson's Disease",
-        "url": "https://clinicaltrials.gov/study/NCT07882108"
+        "id": "clinicaltrials-gov-compared-effect-of-a-fruit-milk-shake-with-a-protein-carbohydrate-supp",
+        "publishedAt": "2013-01-16",
+        "ageDays": 5066,
+        "title": "Compared Effect of a Fruit Milk Shake With a Protein-Carbohydrate Supplement on Recovery After Resistance Exercise",
+        "url": "https://clinicaltrials.gov/study/NCT01555775"
       },
       {
-        "id": "clinicaltrials-gov-comparing-the-efficacy-and-safety-of-high-titer-versus-low-titer-anti",
-        "publishedAt": "2019-06-25",
-        "ageDays": 2708,
-        "title": "Comparing the Efficacy and Safety of High-Titer Versus Low-Titer Anti-Influenza Immune Plasma for the Treatment of Severe Influenza A",
-        "url": "https://clinicaltrials.gov/study/NCT02572817"
+        "id": "clinicaltrials-gov-effects-of-compound-probiotics-polygonatum-sibiricum-on-liver-health-a",
+        "publishedAt": "2025-03-12",
+        "ageDays": 628,
+        "title": "Effects of Compound Probiotics-Polygonatum Sibiricum on Liver Health and Metabolism in Middle-aged and Elderly People",
+        "url": "https://clinicaltrials.gov/study/NCT06873412"
       },
       {
-        "id": "clinicaltrials-gov-supplemental-adjuvants-for-intracellular-nutrition-and-treatment",
-        "publishedAt": "2011-07-20",
-        "ageDays": 5605,
-        "title": "Supplemental Adjuvants for Intracellular Nutrition and Treatment",
-        "url": "https://clinicaltrials.gov/study/NCT00893724"
+        "id": "clinicaltrials-gov-development-feasibility-and-acceptability-of-fathers-and-babies-fab",
+        "publishedAt": "2022-07-18",
+        "ageDays": 1596,
+        "title": "Development, Feasibility and Acceptability of Fathers and Babies (FAB): A Pilot Study",
+        "url": "https://clinicaltrials.gov/study/NCT03427528"
       },
       {
-        "id": "clinicaltrials-gov-evaluation-of-the-metabolome-in-diverticular-disease",
-        "publishedAt": "2014-10-17",
-        "ageDays": 4420,
-        "title": "Evaluation of the Metabolome in Diverticular Disease",
-        "url": "https://clinicaltrials.gov/study/NCT01831323"
-      },
-      {
-        "id": "clinicaltrials-gov-on-demand-oxygen-delivery-system-study",
-        "publishedAt": "2026-04-30",
-        "ageDays": 207,
-        "title": "On-Demand Oxygen Delivery System Study",
-        "url": "https://clinicaltrials.gov/study/NCT02962570"
-      },
-      {
-        "id": "clinicaltrials-gov-safety-and-tolerability-of-a-nutritional-formula-designed-to-aid-in-ma",
-        "publishedAt": "2026-03-05",
-        "ageDays": 263,
-        "title": "Safety and Tolerability of a Nutritional Formula Designed to Aid in Maintenance of Muscle During Periods of Caloric Restriction in Adults",
-        "url": "https://clinicaltrials.gov/study/NCT07447843"
-      },
-      {
-        "id": "clinicaltrials-gov-efficacy-and-safety-of-acute-topical-and-aromatic-essential-oil-based",
-        "publishedAt": "2026-10-15",
-        "ageDays": 39,
-        "title": "Efficacy and Safety of Acute Topical and Aromatic Essential Oil-Based Products for Cognitive Support",
-        "url": "https://clinicaltrials.gov/study/NCT07623811"
-      },
-      {
-        "id": "clinicaltrials-gov-investigations-of-botanicals-on-food-intake-satiety-weight-loss-and",
-        "publishedAt": "2014-03-31",
-        "ageDays": 4620,
-        "title": "Investigations of Botanicals on Food Intake, Satiety, Weight Loss, and Oxidative Stress",
-        "url": "https://clinicaltrials.gov/study/NCT01238887"
-      },
-      {
-        "id": "clinicaltrials-gov-a-trial-of-a-botanical-drug-containing-east-indian-sandalwood-oil-eis",
-        "publishedAt": "2021-05-03",
-        "ageDays": 2030,
-        "title": "A Trial of a Botanical Drug Containing East Indian Sandalwood Oil (EISO) for the Treatment of External Genital Warts",
-        "url": "https://clinicaltrials.gov/study/NCT03158974"
-      },
-      {
-        "id": "clinicaltrials-gov-efficacy-of-myalgesin-to-support-joint-function-in-patients-with-knee",
-        "publishedAt": "2007-12-28",
-        "ageDays": 6905,
-        "title": "Efficacy of Myalgesin™ to Support Joint Function in Patients With Knee Osteoarthritis",
-        "url": "https://clinicaltrials.gov/study/NCT00577330"
-      },
-      {
-        "id": "clinicaltrials-gov-developmental-origins-of-healthy-and-unhealthy-ageing-the-role-of-mat",
-        "publishedAt": "2016-03-22",
-        "ageDays": 3898,
-        "title": "Developmental ORIgins of Healthy and Unhealthy AgeiNg: the Role of Maternal Obesity",
-        "url": "https://clinicaltrials.gov/study/NCT01931540"
-      },
-      {
-        "id": "clinicaltrials-gov-alternation-of-non-alcoholic-fatty-liver-disease-nafld-and-cardiovas",
+        "id": "clinicaltrials-gov-the-impact-of-exercise-intervention-on-physical-function-falls-and-ph",
         "publishedAt": "2024-02-07",
-        "ageDays": 1020,
-        "title": "Alternation of Non-alcoholic Fatty Liver Disease (NAFLD) and Cardiovascular Risks After Liftestyle Modification: A Ultrasound Attenuation Imaging-Based Study",
-        "url": "https://clinicaltrials.gov/study/NCT04440540"
+        "ageDays": 1027,
+        "title": "The Impact of Exercise Intervention on Physical Function Falls, and Physical Restraint for Long-term Care Residents",
+        "url": "https://clinicaltrials.gov/study/NCT06096467"
       },
       {
-        "id": "clinicaltrials-gov-effect-of-electroacupuncture-on-obesity",
-        "publishedAt": "2022-11-10",
-        "ageDays": 1474,
-        "title": "Effect of Electroacupuncture on Obesity",
-        "url": "https://clinicaltrials.gov/study/NCT05237089"
+        "id": "clinicaltrials-gov-evaluating-procedure-pairing-of-a-post-procedure-cream-versus-a-compar",
+        "publishedAt": "2024-04-10",
+        "ageDays": 964,
+        "title": "Evaluating Procedure Pairing of a Post-Procedure Cream Versus a Comparator in Patients Treated With a Radiofrequency Microneedling for Facial Rejuvenation",
+        "url": "https://clinicaltrials.gov/study/NCT06157853"
       },
       {
-        "id": "clinicaltrials-gov-red-fleshed-apple-as-a-novel-anthocyanin-biofortified-food-to-improve",
-        "publishedAt": "2019-01-07",
-        "ageDays": 2877,
-        "title": "Red-fleshed Apple as a Novel Anthocyanin-biofortified Food to Improve Cardiometabolic Risk Factors.",
-        "url": "https://clinicaltrials.gov/study/NCT03795324"
+        "id": "clinicaltrials-gov-apple-peptide-complex-for-post-surgical-and-aesthetic-skin-recovery",
+        "publishedAt": "2026-09-08",
+        "ageDays": 83,
+        "title": "Apple Peptide Complex for Post-Surgical and Aesthetic Skin Recovery",
+        "url": "https://clinicaltrials.gov/study/NCT07807085"
       },
       {
-        "id": "clinicaltrials-gov-study-of-key-electro-acupuncture-technique-on-migraine",
-        "publishedAt": "2020-02-05",
-        "ageDays": 2483,
-        "title": "Study of Key Electro-acupuncture Technique on Migraine",
-        "url": "https://clinicaltrials.gov/study/NCT02580968"
+        "id": "clinicaltrials-gov-safety-and-efficacy-study-in-hepatitis-c-patients-with-phn121",
+        "publishedAt": "2013-11-26",
+        "ageDays": 4752,
+        "title": "Safety and Efficacy Study in Hepatitis C Patients With PHN121",
+        "url": "https://clinicaltrials.gov/study/NCT01052090"
       },
       {
-        "id": "clinicaltrials-gov-evaluating-the-effectiveness-of-a-smart-screening-and-tiered-managemen",
-        "publishedAt": "2026-07-16",
+        "id": "clinicaltrials-gov-multi-component-nutrition-intrinsic-capacity-and-physical-function-i",
+        "publishedAt": "2026-09-11",
+        "ageDays": 80,
+        "title": "Multi-Component Nutrition, Intrinsic Capacity, and Physical Function in Older Adults",
+        "url": "https://clinicaltrials.gov/study/NCT07815158"
+      },
+      {
+        "id": "clinicaltrials-gov-a-safety-and-efficacy-study-of-a-nutraceutical-in-aging-males-with-thi",
+        "publishedAt": "2025-12-04",
+        "ageDays": 361,
+        "title": "A Safety and Efficacy Study of a Nutraceutical in Aging Males With Thinning Hair",
+        "url": "https://clinicaltrials.gov/study/NCT06854575"
+      },
+      {
+        "id": "clinicaltrials-gov-avoiding-diabetes-after-pregnancy-trial-in-moms",
+        "publishedAt": "2023-03-09",
+        "ageDays": 1362,
+        "title": "Avoiding Diabetes After Pregnancy Trial in Moms",
+        "url": "https://clinicaltrials.gov/study/NCT01918345"
+      },
+      {
+        "id": "clinicaltrials-gov-assessing-efficacy-and-safety-of-flexible-dosing-with-vardenafil-in-su",
+        "publishedAt": "2013-10-11",
+        "ageDays": 4798,
+        "title": "Assessing Efficacy and Safety of Flexible Dosing With Vardenafil in Subjects With Erectile Dysfunction and Hyperlipidemia",
+        "url": "https://clinicaltrials.gov/study/NCT00663845"
+      },
+      {
+        "id": "clinicaltrials-gov-self-regulatory-control-and-eating-a-neuroimaging-study-of-bulimia-ne",
+        "publishedAt": "2014-10-07",
+        "ageDays": 4437,
+        "title": "Self-regulatory Control and Eating: A Neuroimaging Study of Bulimia Nervosa",
+        "url": "https://clinicaltrials.gov/study/NCT01935401"
+      },
+      {
+        "id": "clinicaltrials-gov-a-study-evaluating-rocatinlimab-in-moderate-to-severe-atopic-dermatiti",
+        "publishedAt": "2026-07-23",
         "ageDays": 130,
-        "title": "Evaluating the Effectiveness of a Smart Screening and Tiered Management Tool for Diabetic Kidney Disease in Primary Care: A Cluster Randomized Trial",
-        "url": "https://clinicaltrials.gov/study/NCT07707518"
+        "title": "A Study Evaluating Rocatinlimab in Moderate-to-severe Atopic Dermatitis (ROCKET-IGNITE)",
+        "url": "https://clinicaltrials.gov/study/NCT05398445"
       },
       {
-        "id": "clinicaltrials-gov-clinical-trial-scheme-of-shu-gan-yi-yang-capsule",
-        "publishedAt": "2017-09-25",
-        "ageDays": 3346,
-        "title": "Clinical Trial Scheme of Shu Gan yi Yang Capsule",
-        "url": "https://clinicaltrials.gov/study/NCT03290313"
+        "id": "clinicaltrials-gov-placebo-in-acupuncture",
+        "publishedAt": "2010-01-29",
+        "ageDays": 6149,
+        "title": "Placebo in Acupuncture",
+        "url": "https://clinicaltrials.gov/study/NCT01054495"
       },
       {
-        "id": "clinicaltrials-gov-evaluation-of-the-curative-effect-of-ru-yi-jin-huang-saan",
-        "publishedAt": "2025-03-19",
-        "ageDays": 614,
-        "title": "Evaluation of the Curative Effect of Ru-Yi-Jin-Huang-Saan",
-        "url": "https://clinicaltrials.gov/study/NCT05638360"
+        "id": "clinicaltrials-gov-the-study-of-cctm-and-common-diseases",
+        "publishedAt": "2016-12-21",
+        "ageDays": 3631,
+        "title": "The Study of CCTM and Common Diseases",
+        "url": "https://clinicaltrials.gov/study/NCT02998944"
       },
       {
-        "id": "pubmed-the-neurocognitive-basis-of-healthy-longevity-an-integrative-review-o",
-        "publishedAt": "2026-Nov-22",
-        "ageDays": 21,
-        "title": "The Neurocognitive Basis of Healthy Longevity: An Integrative Review of Brain Aging and Longevity Mechanisms.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43068747/"
+        "id": "clinicaltrials-gov-assessment-on-effects-of-tongjiang-granule-in-treating-nonerosive-refl",
+        "publishedAt": "2022-04-05",
+        "ageDays": 1700,
+        "title": "Assessment on Effects of Tongjiang Granule in Treating Nonerosive Reflux Disease Overlapping Epigastric Pain Syndrome",
+        "url": "https://clinicaltrials.gov/study/NCT05312463"
       },
       {
-        "id": "pubmed-lactate-lactylation-signaling-at-the-macrophage-disc-cell-interface-i",
-        "publishedAt": "2026-Nov-21",
-        "ageDays": 21,
-        "title": "Lactate-Lactylation Signaling at the Macrophage-Disc Cell Interface: Immunometabolic Mechanisms and Therapeutic Opportunities in Intervertebral Disc Degeneration.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43066882/"
+        "id": "pubmed-pulmonary-microbiota-derived-lipopolysaccharide-exacerbates-silica-ind",
+        "publishedAt": "2026-Nov-28",
+        "ageDays": 28,
+        "title": "Pulmonary Microbiota-Derived Lipopolysaccharide Exacerbates Silica-Induced Pulmonary Fibrosis Through Influencing AT2 Senescence Driven by Glutamine Metabolism.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106556/"
+      },
+      {
+        "id": "pubmed-a-nano-engineered-intelligent-hydrogel-scaffold-hierarchically-regulat",
+        "publishedAt": "2026-Nov-28",
+        "ageDays": 28,
+        "title": "A Nano-Engineered Intelligent Hydrogel Scaffold Hierarchically Regulates Microenvironment for Cranial Bone Regeneration.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104787/"
+      },
+      {
+        "id": "pubmed-senescence-driven-immune-dysfunction-in-hepatobiliary-cancer-from-mic",
+        "publishedAt": "2026-Nov-27",
+        "ageDays": 28,
+        "title": "Senescence-Driven Immune Dysfunction in Hepatobiliary Cancer: From Microenvironmental Mechanisms to Therapeutic Insights.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103656/"
+      },
+      {
+        "id": "pubmed-procyanidin-c1-attenuates-diabetic-tubular-senescence-and-injury-by-mo",
+        "publishedAt": "2026-Nov-17",
+        "ageDays": 29,
+        "title": "Procyanidin C1 attenuates diabetic tubular senescence and injury by modulating arginase-2/ROS/p53 signaling.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103160/"
       }
     ]
   },
