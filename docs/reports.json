@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:18:46.956309+00:00",
+  "generatedAt": "2026-12-07T10:19:04.225942+00:00",
   "reports": [
     {
       "entry": {
@@ -22272,6 +22272,1080 @@
           }
         ],
         "publishedAt": "2026-11-30T10:18:46.956309+00:00"
+      }
+    },
+    {
+      "entry": {
+        "id": "2026-W50-auto-202612071019",
+        "week": "2026-W50",
+        "issue": 50,
+        "issueLabel": "第50期",
+        "status": "published",
+        "path": "published/2026-W50-auto-202612071019.json",
+        "generatedAt": "2026-12-07T10:19:04.225942+00:00",
+        "publishedAt": "2026-12-07T10:19:04.225942+00:00"
+      },
+      "report": {
+        "schemaVersion": 1,
+        "week": "2026-W50",
+        "issue": 50,
+        "issueLabel": "第50期",
+        "status": "published",
+        "period": {
+          "from": "2026-12-07",
+          "to": "2026-12-13"
+        },
+        "generatedAt": "2026-12-07T10:19:04.225942+00:00",
+        "judgement": "自动采集、自动去重、自动分类和自动发布；读者只需浏览正式周报并提取有用信息。",
+        "opportunities": [],
+        "risks": [],
+        "actions": [],
+        "moduleOrder": [
+          "academic-frontier",
+          "industry-progress",
+          "health-food-competitors",
+          "food-ingredients",
+          "ai-applications"
+        ],
+        "items": [
+          {
+            "id": "crossref-human-centered-cognitive-data-architectures",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Human-Centered Cognitive Data Architectures",
+            "titleZh": "Human-Centered Cognitive Data Architectures",
+            "url": "https://doi.org/10.4018/979-8-2600-1227-7.ch004",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.4018/979-8-2600-1227-7.ch004"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Human-Centered Cognitive Data Architectures",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Human-Centered Cognitive Data Architectures",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.4018/979-8-2600-1227-7.ch004",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237689+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-technological-enablers-of-human-capital-agility",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Technological Enablers of Human Capital Agility",
+            "titleZh": "Technological Enablers of Human Capital Agility",
+            "url": "https://doi.org/10.4018/979-8-3373-8867-0.ch011",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.4018/979-8-3373-8867-0.ch011"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Technological Enablers of Human Capital Agility",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Technological Enablers of Human Capital Agility",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.4018/979-8-3373-8867-0.ch011",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237718+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-citizenship-policing-and-electoral-exclusion-a-comparative-study-of",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Citizenship, Policing, And Electoral Exclusion: A Comparative Study of Assam and West Bengal",
+            "titleZh": "Citizenship, Policing, And Electoral Exclusion: A Comparative Study of Assam and West Bengal",
+            "url": "https://doi.org/10.47191/ijsshr/v9-i12-06",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.47191/ijsshr/v9-i12-06"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Citizenship, Policing, And Electoral Exclusion: A Comparative Study of Assam and West Bengal",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Citizenship, Policing, And Electoral Exclusion: A Comparative Study of Assam and West Bengal",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.47191/ijsshr/v9-i12-06",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237743+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-human-resources-management-restructuring-through-blockchain-technology",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Human Resources Management Restructuring through Blockchain Technology: The Opportunities and Organizational Challenges",
+            "titleZh": "Human Resources Management Restructuring through Blockchain Technology: The Opportunities and Organizational Challenges",
+            "url": "https://doi.org/10.54878/pgpmr824",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.54878/pgpmr824"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Human Resources Management Restructuring through Blockchain Technology: The Opportunities and Organizational Challenges",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Human Resources Management Restructuring through Blockchain Technology: The Opportunities and Organizational Challenges",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.54878/pgpmr824",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237783+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-depression-functional-ambulation-and-dietary-habits-in-patients-after",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Depression, functional ambulation and dietary habits in patients after percutaneous coronary intervention attending cardiac rehabilitation: an analytical cross-sectional study from Karachi, Pakistan",
+            "titleZh": "Depression, functional ambulation and dietary habits in patients after percutaneous coronary intervention attending cardiac rehabilitation: an analytical cross-sectional study from Karachi, Pakistan",
+            "url": "https://doi.org/10.61336/ajfp/2026-01-87",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.61336/ajfp/2026-01-87"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Depression, functional ambulation and dietary habits in patients after percutaneous coronary intervention attending cardiac rehabilitation: an analytical cross-sectional study from Karachi, Pakistan",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Depression, functional ambulation and dietary habits in patients after percutaneous coronary intervention attending cardiac rehabilitation: an analytical cross-sectional study from Karachi, Pakistan",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.61336/ajfp/2026-01-87",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237821+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-la-protection-de-l-enfance-nouvelle-mesure-de-la-puissance",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "La protection de l’enfance, nouvelle mesure de la puissance",
+            "titleZh": "La protection de l’enfance, nouvelle mesure de la puissance",
+            "url": "https://doi.org/10.3917/ffo.426.0083",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.3917/ffo.426.0083"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：La protection de l’enfance, nouvelle mesure de la puissance",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：La protection de l’enfance, nouvelle mesure de la puissance",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.3917/ffo.426.0083",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238034+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-impressions-de-kyiv",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Impressions de Kyiv",
+            "titleZh": "Impressions de Kyiv",
+            "url": "https://doi.org/10.3917/ffo.426.0094",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.3917/ffo.426.0094"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Impressions de Kyiv",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Impressions de Kyiv",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.3917/ffo.426.0094",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238053+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-rainfall-input-screening-and-deep-learning-based-water-level-forecasti",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Rainfall input screening and deep learning-based water level forecasting for short response basins: application to the Wangsuk Stream basin, South Korea",
+            "titleZh": "Rainfall input screening and deep learning-based water level forecasting for short response basins: application to the Wangsuk Stream basin, South Korea",
+            "url": "https://doi.org/10.1007/s13201-026-03030-6",
+            "publishedAt": "2026-12-07T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1007/s13201-026-03030-6"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-07 收录/发布：Rainfall input screening and deep learning-based water level forecasting for short response basins: application to the Wangsuk Stream basin, South Korea",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Rainfall input screening and deep learning-based water level forecasting for short response basins: application to the Wangsuk Stream basin, South Korea",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1007/s13201-026-03030-6",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238075+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-training-reward-responsiveness-through-virtual-reality",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Training Reward Responsiveness Through Virtual Reality",
+            "titleZh": "Training Reward Responsiveness Through Virtual Reality",
+            "url": "https://clinicaltrials.gov/study/NCT07219875",
+            "publishedAt": "2026-12-02T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07219875"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-02 收录/发布：Training Reward Responsiveness Through Virtual Reality",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.9,
+              "actionability": 8.4
+            },
+            "significance": "更新企业/品牌池，记录产品、原料、功效宣称、证据与渠道动作：Training Reward Responsiveness Through Virtual Reality",
+            "recommendedAction": "更新企业档案，记录品牌、产品、成分、功效宣称、证据等级和商业动作。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07219875",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238216+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "health-food-competitors"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-sivelestat-sodium-as-an-adjunct-to-endovascular-thrombectomy-for-acute",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "industry-progress"
+            ],
+            "primaryModuleId": "industry-progress",
+            "titleOriginal": "Sivelestat Sodium as an Adjunct to Endovascular Thrombectomy for Acute Anterior Circulation Large-Vessel Occlusion",
+            "titleZh": "Sivelestat Sodium as an Adjunct to Endovascular Thrombectomy for Acute Anterior Circulation Large-Vessel Occlusion",
+            "url": "https://clinicaltrials.gov/study/NCT07552610",
+            "publishedAt": "2026-12-03T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07552610"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-03 收录/发布：Sivelestat Sodium as an Adjunct to Endovascular Thrombectomy for Acute Anterior Circulation Large-Vessel Occlusion",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.9,
+              "actionability": 8.4
+            },
+            "significance": "提取原料名称、剂量、规范、安全性和人体证据设计，判断是否值得进入原料库：Sivelestat Sodium as an Adjunct to Endovascular Thrombectomy for Acute Anterior Circulation Large-Vessel Occlusion",
+            "recommendedAction": "整理原料名、适用人群、剂量、法规状态和证据设计，标注是否可进入后续深挖。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07552610",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238602+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "food-ingredients"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-multimodal-classification-and-malignant-risk-stratification-of-pancrea",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Multimodal Classification and Malignant Risk Stratification of Pancreatic Space-Occupying Lesions",
+            "titleZh": "Multimodal Classification and Malignant Risk Stratification of Pancreatic Space-Occupying Lesions",
+            "url": "https://clinicaltrials.gov/study/NCT07957261",
+            "publishedAt": "2026-11-24T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07957261"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-24 收录/发布：Multimodal Classification and Malignant Risk Stratification of Pancreatic Space-Occupying Lesions",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.3,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Multimodal Classification and Malignant Risk Stratification of Pancreatic Space-Occupying Lesions",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07957261",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.239611+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-shoal-hundreds-of-docked-ligands-per-second-on-a-single-gpu",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Shoal: Hundreds of docked ligands per second on a single GPU",
+            "titleZh": "Shoal: Hundreds of docked ligands per second on a single GPU",
+            "url": "http://arxiv.org/abs/2612.07960v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07960v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：Shoal: Hundreds of docked ligands per second on a single GPU",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Shoal: Hundreds of docked ligands per second on a single GPU",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07960v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237838+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-decorrelated-inputs-let-uncoupled-stdp-neurons-divide-a-hidden-spike-p",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+            "titleZh": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+            "url": "http://arxiv.org/abs/2612.07920v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07920v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07920v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237854+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-sparse-autoencoder-features-causally-influence-active-site-token-predi",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+            "titleZh": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+            "url": "http://arxiv.org/abs/2612.07896v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07896v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07896v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.237987+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-banglamedkg-an-integrated-knowledge-graph-of-bangladeshi-medicinal-pl",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
+            "titleZh": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
+            "url": "http://arxiv.org/abs/2612.07882v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07882v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07882v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238001+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-general-purpose-language-models-predict-variant-effects-across-molecul",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "General-purpose language models predict variant effects across molecular systems",
+            "titleZh": "General-purpose language models predict variant effects across molecular systems",
+            "url": "http://arxiv.org/abs/2612.07874v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07874v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：General-purpose language models predict variant effects across molecular systems",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：General-purpose language models predict variant effects across molecular systems",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07874v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238013+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-regic-reciprocal-geometry-guidance-with-image-layer-coupling-for-phys",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "industry-progress"
+            ],
+            "primaryModuleId": "industry-progress",
+            "titleOriginal": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+            "titleZh": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+            "url": "http://arxiv.org/abs/2612.07983v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07983v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07983v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238227+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "ai-applications"
+            ]
+          },
+          {
+            "id": "arxiv-transfer-learning-of-superhard-to-flexible-wide-band-gap-inorganic-mat",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+            "titleZh": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+            "url": "http://arxiv.org/abs/2612.07979v1",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.07979v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-04 收录/发布：Transfer learning of superhard to flexible wide band gap inorganic materials",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Transfer learning of superhard to flexible wide band gap inorganic materials",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.07979v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-07T10:19:04.238237+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          }
+        ],
+        "topItemIds": [
+          "clinicaltrials-gov-training-reward-responsiveness-through-virtual-reality",
+          "clinicaltrials-gov-sivelestat-sodium-as-an-adjunct-to-endovascular-thrombectomy-for-acute",
+          "crossref-human-centered-cognitive-data-architectures",
+          "crossref-technological-enablers-of-human-capital-agility",
+          "crossref-citizenship-policing-and-electoral-exclusion-a-comparative-study-of",
+          "crossref-human-resources-management-restructuring-through-blockchain-technology",
+          "crossref-depression-functional-ambulation-and-dietary-habits-in-patients-after",
+          "crossref-la-protection-de-l-enfance-nouvelle-mesure-de-la-puissance",
+          "crossref-impressions-de-kyiv",
+          "crossref-rainfall-input-screening-and-deep-learning-based-water-level-forecasti"
+        ],
+        "coverage": [
+          {
+            "sourceId": "automated-weekly-pipeline",
+            "status": "ok",
+            "attempts": 1,
+            "checkedAt": "2026-12-07T10:19:04.225942+00:00",
+            "itemCount": 18,
+            "recordErrors": 0,
+            "pageErrors": 0,
+            "recencyWindowDays": 14
+          }
+        ],
+        "publishedAt": "2026-12-07T10:19:04.225942+00:00"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:18:46.919552+00:00",
+  "generatedAt": "2026-12-07T10:19:04.190262+00:00",
   "searchTaskCount": 348,
-  "candidateCount": 264,
+  "candidateCount": 261,
   "discoveryWindowDays": 14,
   "searchPlanQuality": {
     "missingSearchUrls": [],
@@ -28,218 +28,218 @@
     }
   },
   "candidateRecency": {
-    "datedCandidateCount": 259,
-    "staleCandidateCount": 185,
+    "datedCandidateCount": 236,
+    "staleCandidateCount": 141,
     "staleCandidates": [
       {
-        "id": "pubmed-effects-of-a-24-week-resistance-exercise-programme-on-brain-amyloid-an",
-        "publishedAt": "2026-Nov-27",
-        "ageDays": 28,
-        "title": "Effects of a 24-week resistance exercise programme on brain amyloid and Alzheimer's disease blood-based biomarkers: the AGUEDA randomised controlled trial.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43103786/"
+        "id": "pubmed-plasma-proteomic-biomarker-assisted-diagnosis-and-prognosis-of-acute-a",
+        "publishedAt": "2026-Nov-30",
+        "ageDays": 34,
+        "title": "Plasma proteomic biomarker-assisted diagnosis and prognosis of acute aortic dissection.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142942/"
       },
       {
-        "id": "pubmed-genomic-stratification-reveals-kdm6a-alterations-as-a-novel-prognostic",
-        "publishedAt": "2026-Nov-27",
-        "ageDays": 28,
-        "title": "Genomic stratification reveals KDM6A alterations as a novel prognostic biomarker in biliary tract cancer.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43102628/"
+        "id": "pubmed-mandarin-speech-biomarkers-for-cognitive-impairment-screening-in-commu",
+        "publishedAt": "2026-Nov-30",
+        "ageDays": 34,
+        "title": "Mandarin speech biomarkers for cognitive impairment screening in community-dwelling older adults.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138492/"
       },
       {
-        "id": "pubmed-relative-tracer-delivery-from-18-f-mk6240-pet-imaging-as-a-perfusion",
-        "publishedAt": "2026-Nov-27",
-        "ageDays": 28,
-        "title": "Relative tracer delivery from [(18)F]MK6240 PET imaging as a perfusion-sensitive biomarker across aging and clinically defined cognitive impairment.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43102606/"
+        "id": "clinicaltrials-gov-the-calerie-legacy-study",
+        "publishedAt": "2026-06-09",
+        "ageDays": 181,
+        "title": "The CALERIE™ Legacy Study",
+        "url": "https://clinicaltrials.gov/study/NCT05651620"
       },
       {
-        "id": "pubmed-whole-genome-bisulfite-sequencing-reveals-dna-methylation-and-regulato",
-        "publishedAt": "2026-Nov-26",
-        "ageDays": 28,
-        "title": "Whole-genome bisulfite sequencing reveals DNA methylation and regulatory variant landscapes in de novo Parkinson's disease.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43098093/"
+        "id": "clinicaltrials-gov-older-adults-recovery-dynamics-after-cardiac-surgery",
+        "publishedAt": "2026-08-28",
+        "ageDays": 101,
+        "title": "Older Adults' Recovery Dynamics After Cardiac Surgery",
+        "url": "https://clinicaltrials.gov/study/NCT07793708"
       },
       {
-        "id": "clinicaltrials-gov-effect-of-extra-virgin-olive-oil-consumption-on-the-occurrence-of-card",
-        "publishedAt": "2026-08-12",
-        "ageDays": 110,
-        "title": "Effect of Extra Virgin Olive Oil Consumption on the Occurrence of Cardiovascular Events in Population Living With HIV",
-        "url": "https://clinicaltrials.gov/study/NCT07761819"
+        "id": "clinicaltrials-gov-the-effect-of-pre-exercise-feeding-on-bone-turnover-biomarkers",
+        "publishedAt": "2024-08-13",
+        "ageDays": 846,
+        "title": "The Effect of Pre-exercise Feeding on Bone Turnover Biomarkers",
+        "url": "https://clinicaltrials.gov/study/NCT06550466"
       },
       {
-        "id": "clinicaltrials-gov-the-effect-of-blueberry-supplementation-on-cognitive-functioning-in-ol",
-        "publishedAt": "2025-09-12",
-        "ageDays": 444,
-        "title": "The Effect of Blueberry Supplementation on Cognitive Functioning in Older Adults",
-        "url": "https://clinicaltrials.gov/study/NCT07170943"
+        "id": "clinicaltrials-gov-can-lifestyle-changes-reverse-early-stage-alzheimer-s-disease",
+        "publishedAt": "2022-09-15",
+        "ageDays": 1544,
+        "title": "Can Lifestyle Changes Reverse Early-Stage Alzheimer's Disease",
+        "url": "https://clinicaltrials.gov/study/NCT04606420"
       },
       {
-        "id": "clinicaltrials-gov-early-detection-of-vascular-dysfunction-using-biomarkers-from-lagrangi",
-        "publishedAt": "2025-07-02",
-        "ageDays": 516,
-        "title": "Early Detection of Vascular Dysfunction Using Biomarkers From Lagrangian Carotid Strain Imaging",
-        "url": "https://clinicaltrials.gov/study/NCT04632485"
+        "id": "clinicaltrials-gov-exploratory-study-on-the-role-of-vitamin-c-in-promoting-health-in-midd",
+        "publishedAt": "2025-06-27",
+        "ageDays": 528,
+        "title": "Exploratory Study on the Role of Vitamin C in Promoting Health in Middle-Aged and Elderly Adults",
+        "url": "https://clinicaltrials.gov/study/NCT06794255"
       },
       {
-        "id": "clinicaltrials-gov-lifestyle-intervention-trial-in-obese-elderly",
-        "publishedAt": "2020-01-22",
-        "ageDays": 2504,
-        "title": "Lifestyle Intervention Trial in Obese Elderly",
-        "url": "https://clinicaltrials.gov/study/NCT01065636"
+        "id": "clinicaltrials-gov-covid-19-infection-and-pulmonary-distress-treatment-with-zanubrutinib",
+        "publishedAt": "2024-10-26",
+        "ageDays": 772,
+        "title": "Covid-19 Infection and Pulmonary Distress Treatment With Zanubrutinib in Hospitalized Participants",
+        "url": "https://clinicaltrials.gov/study/NCT04382586"
       },
       {
-        "id": "clinicaltrials-gov-analysis-of-the-postprandial-effects-of-a-vegetable-protein-mixture-ri",
-        "publishedAt": "2026-08-05",
-        "ageDays": 117,
-        "title": "Analysis of the Postprandial Effects of a Vegetable Protein Mixture Rich in Arginine, Cysteine and Leucine on Endothelial Dysfunction and Inflammation at Low Noise in Elderly People With Cardiometabolic Risk",
-        "url": "https://clinicaltrials.gov/study/NCT04923555"
+        "id": "clinicaltrials-gov-progressing-home-health-rehabilitation-for-older-adults",
+        "publishedAt": "2024-03-07",
+        "ageDays": 1005,
+        "title": "Progressing Home Health Rehabilitation for Older Adults",
+        "url": "https://clinicaltrials.gov/study/NCT02905370"
       },
       {
-        "id": "clinicaltrials-gov-efficacy-of-a-hydrolyzed-chicken-collagen-type-ii-in-alleviating-joint",
-        "publishedAt": "2021-07-08",
-        "ageDays": 1971,
-        "title": "Efficacy of a Hydrolyzed Chicken Collagen Type II in Alleviating Joint Discomfort",
-        "url": "https://clinicaltrials.gov/study/NCT04955353"
+        "id": "clinicaltrials-gov-effectiveness-of-reanimator-muller-in-patients-with-chest-tube",
+        "publishedAt": "2015-06-15",
+        "ageDays": 4193,
+        "title": "Effectiveness of Reanimator Muller in Patients With Chest Tube",
+        "url": "https://clinicaltrials.gov/study/NCT02472041"
       },
       {
-        "id": "clinicaltrials-gov-compared-effect-of-a-fruit-milk-shake-with-a-protein-carbohydrate-supp",
-        "publishedAt": "2013-01-16",
-        "ageDays": 5066,
-        "title": "Compared Effect of a Fruit Milk Shake With a Protein-Carbohydrate Supplement on Recovery After Resistance Exercise",
-        "url": "https://clinicaltrials.gov/study/NCT01555775"
+        "id": "clinicaltrials-gov-study-to-monitor-the-occurrence-of-viral-variants-in-patients-with-com",
+        "publishedAt": "2026-10-06",
+        "ageDays": 62,
+        "title": "Study to Monitor the Occurrence of Viral Variants in Patients With Compromised Immune Systems Being Treated for COVID-19",
+        "url": "https://clinicaltrials.gov/study/NCT05305651"
       },
       {
-        "id": "clinicaltrials-gov-effects-of-compound-probiotics-polygonatum-sibiricum-on-liver-health-a",
-        "publishedAt": "2025-03-12",
-        "ageDays": 628,
-        "title": "Effects of Compound Probiotics-Polygonatum Sibiricum on Liver Health and Metabolism in Middle-aged and Elderly People",
-        "url": "https://clinicaltrials.gov/study/NCT06873412"
+        "id": "clinicaltrials-gov-high-dose-vitamin-d-supplementation-and-exercise-effects-on-vitamin-d",
+        "publishedAt": "2025-12-30",
+        "ageDays": 342,
+        "title": "High-Dose Vitamin D Supplementation and Exercise Effects on Vitamin D Metabolites in Professional Football Players",
+        "url": "https://clinicaltrials.gov/study/NCT07310329"
       },
       {
-        "id": "clinicaltrials-gov-development-feasibility-and-acceptability-of-fathers-and-babies-fab",
-        "publishedAt": "2022-07-18",
-        "ageDays": 1596,
-        "title": "Development, Feasibility and Acceptability of Fathers and Babies (FAB): A Pilot Study",
-        "url": "https://clinicaltrials.gov/study/NCT03427528"
+        "id": "clinicaltrials-gov-study-to-reinforce-immunity-stri-phase-2-clinical-trial",
+        "publishedAt": "2022-09-09",
+        "ageDays": 1550,
+        "title": "Study to Reinforce Immunity (STRI) Phase 2 Clinical Trial",
+        "url": "https://clinicaltrials.gov/study/NCT05046561"
       },
       {
-        "id": "clinicaltrials-gov-the-impact-of-exercise-intervention-on-physical-function-falls-and-ph",
-        "publishedAt": "2024-02-07",
-        "ageDays": 1027,
-        "title": "The Impact of Exercise Intervention on Physical Function Falls, and Physical Restraint for Long-term Care Residents",
-        "url": "https://clinicaltrials.gov/study/NCT06096467"
+        "id": "clinicaltrials-gov-eat-ing-enhancing-anticancer-treatment-safety-via-immunomodulatory-nu",
+        "publishedAt": "2026-05-15",
+        "ageDays": 206,
+        "title": "EAT-ING: Enhancing Anticancer Treatment Safety Via Immunomodulatory Nutritional Support in Advanced Gastrointestinal Cancers",
+        "url": "https://clinicaltrials.gov/study/NCT07590622"
       },
       {
-        "id": "clinicaltrials-gov-evaluating-procedure-pairing-of-a-post-procedure-cream-versus-a-compar",
-        "publishedAt": "2024-04-10",
-        "ageDays": 964,
-        "title": "Evaluating Procedure Pairing of a Post-Procedure Cream Versus a Comparator in Patients Treated With a Radiofrequency Microneedling for Facial Rejuvenation",
-        "url": "https://clinicaltrials.gov/study/NCT06157853"
+        "id": "clinicaltrials-gov-safety-and-efficacy-of-t89-in-the-prevention-and-treatment-of-adults-w",
+        "publishedAt": "2024-08-13",
+        "ageDays": 846,
+        "title": "Safety and Efficacy of T89 in the Prevention and Treatment of Adults With Acute Mountain Sickness (AMS)",
+        "url": "https://clinicaltrials.gov/study/NCT04993729"
       },
       {
-        "id": "clinicaltrials-gov-apple-peptide-complex-for-post-surgical-and-aesthetic-skin-recovery",
-        "publishedAt": "2026-09-08",
-        "ageDays": 83,
-        "title": "Apple Peptide Complex for Post-Surgical and Aesthetic Skin Recovery",
-        "url": "https://clinicaltrials.gov/study/NCT07807085"
+        "id": "clinicaltrials-gov-application-of-chinese-herbal-complementary-and-alternative-medicine",
+        "publishedAt": "2026-03-27",
+        "ageDays": 255,
+        "title": "Application of Chinese Herbal Complementary and Alternative Medicine (CAM) to Improve Human Health and to Further Botanical and Horticultural Sciences",
+        "url": "https://clinicaltrials.gov/study/NCT04650256"
       },
       {
-        "id": "clinicaltrials-gov-safety-and-efficacy-study-in-hepatitis-c-patients-with-phn121",
-        "publishedAt": "2013-11-26",
-        "ageDays": 4752,
-        "title": "Safety and Efficacy Study in Hepatitis C Patients With PHN121",
-        "url": "https://clinicaltrials.gov/study/NCT01052090"
+        "id": "clinicaltrials-gov-clinical-trial-to-survey-results-of-flourish-vaginal-care-system-for-r",
+        "publishedAt": "2023-07-18",
+        "ageDays": 1238,
+        "title": "Clinical Trial to Survey Results of Flourish Vaginal Care System for Recurrent Bacterial Vaginosis",
+        "url": "https://clinicaltrials.gov/study/NCT03734523"
       },
       {
-        "id": "clinicaltrials-gov-multi-component-nutrition-intrinsic-capacity-and-physical-function-i",
-        "publishedAt": "2026-09-11",
-        "ageDays": 80,
-        "title": "Multi-Component Nutrition, Intrinsic Capacity, and Physical Function in Older Adults",
-        "url": "https://clinicaltrials.gov/study/NCT07815158"
+        "id": "clinicaltrials-gov-combined-behavioral-and-analgesic-trial-for-fibromyalgia",
+        "publishedAt": "2019-06-26",
+        "ageDays": 2721,
+        "title": "Combined Behavioral and Analgesic Trial for Fibromyalgia",
+        "url": "https://clinicaltrials.gov/study/NCT01598753"
       },
       {
-        "id": "clinicaltrials-gov-a-safety-and-efficacy-study-of-a-nutraceutical-in-aging-males-with-thi",
-        "publishedAt": "2025-12-04",
-        "ageDays": 361,
-        "title": "A Safety and Efficacy Study of a Nutraceutical in Aging Males With Thinning Hair",
-        "url": "https://clinicaltrials.gov/study/NCT06854575"
+        "id": "clinicaltrials-gov-mobile-weight-loss-intervention-for-adolescent-and-young-adult-cancer",
+        "publishedAt": "2025-10-27",
+        "ageDays": 406,
+        "title": "Mobile Weight Loss Intervention for Adolescent and Young Adult Cancer Survivors",
+        "url": "https://clinicaltrials.gov/study/NCT06171945"
       },
       {
-        "id": "clinicaltrials-gov-avoiding-diabetes-after-pregnancy-trial-in-moms",
-        "publishedAt": "2023-03-09",
-        "ageDays": 1362,
-        "title": "Avoiding Diabetes After Pregnancy Trial in Moms",
-        "url": "https://clinicaltrials.gov/study/NCT01918345"
+        "id": "clinicaltrials-gov-chlorophyllin-tablets-for-urinary-bleeding-following-radiation-therapy",
+        "publishedAt": "2022-04-27",
+        "ageDays": 1685,
+        "title": "Chlorophyllin Tablets for Urinary Bleeding Following Radiation Therapy for Cancers of Pelvic Organs",
+        "url": "https://clinicaltrials.gov/study/NCT05348239"
       },
       {
-        "id": "clinicaltrials-gov-assessing-efficacy-and-safety-of-flexible-dosing-with-vardenafil-in-su",
-        "publishedAt": "2013-10-11",
-        "ageDays": 4798,
-        "title": "Assessing Efficacy and Safety of Flexible Dosing With Vardenafil in Subjects With Erectile Dysfunction and Hyperlipidemia",
-        "url": "https://clinicaltrials.gov/study/NCT00663845"
+        "id": "clinicaltrials-gov-transanal-versus-laparoscopic-total-mesorectal-excision-for-rectal-can",
+        "publishedAt": "2026-10-16",
+        "ageDays": 52,
+        "title": "Transanal Versus Laparoscopic Total Mesorectal Excision For Rectal Cancer",
+        "url": "https://clinicaltrials.gov/study/NCT02966483"
       },
       {
-        "id": "clinicaltrials-gov-self-regulatory-control-and-eating-a-neuroimaging-study-of-bulimia-ne",
-        "publishedAt": "2014-10-07",
-        "ageDays": 4437,
-        "title": "Self-regulatory Control and Eating: A Neuroimaging Study of Bulimia Nervosa",
-        "url": "https://clinicaltrials.gov/study/NCT01935401"
+        "id": "clinicaltrials-gov-randomized-control-trial-of-using-tongue-acupuncture-in-autistic-spect",
+        "publishedAt": "2006-10-20",
+        "ageDays": 7353,
+        "title": "Randomized Control Trial of Using Tongue Acupuncture in Autistic Spectrum Disorder Using PET Scan for Clinical Correlation",
+        "url": "https://clinicaltrials.gov/study/NCT00355329"
       },
       {
-        "id": "clinicaltrials-gov-a-study-evaluating-rocatinlimab-in-moderate-to-severe-atopic-dermatiti",
-        "publishedAt": "2026-07-23",
-        "ageDays": 130,
-        "title": "A Study Evaluating Rocatinlimab in Moderate-to-severe Atopic Dermatitis (ROCKET-IGNITE)",
-        "url": "https://clinicaltrials.gov/study/NCT05398445"
+        "id": "clinicaltrials-gov-health-related-quality-of-life-intervention-in-survivors-of-breast-and",
+        "publishedAt": "2020-06-16",
+        "ageDays": 2365,
+        "title": "Health-related Quality of Life-intervention in Survivors of Breast and Other Cancers Experiencing Cancer-related Fatigue Using Traditional Chinese Medicine: The HERBAL Trial",
+        "url": "https://clinicaltrials.gov/study/NCT04104113"
       },
       {
-        "id": "clinicaltrials-gov-placebo-in-acupuncture",
-        "publishedAt": "2010-01-29",
-        "ageDays": 6149,
-        "title": "Placebo in Acupuncture",
-        "url": "https://clinicaltrials.gov/study/NCT01054495"
+        "id": "clinicaltrials-gov-effects-of-particulate-matter-on-the-pulmonary-function-and-acute-exac",
+        "publishedAt": "2021-09-21",
+        "ageDays": 1903,
+        "title": "Effects of Particulate Matter on the Pulmonary Function and Acute Exacerbation of COPD and Asthma",
+        "url": "https://clinicaltrials.gov/study/NCT03193879"
       },
       {
-        "id": "clinicaltrials-gov-the-study-of-cctm-and-common-diseases",
-        "publishedAt": "2016-12-21",
-        "ageDays": 3631,
-        "title": "The Study of CCTM and Common Diseases",
-        "url": "https://clinicaltrials.gov/study/NCT02998944"
+        "id": "clinicaltrials-gov-a-multicentre-study-on-features-of-the-gut-microbiota-of-patients-with",
+        "publishedAt": "2024-07-29",
+        "ageDays": 861,
+        "title": "A Multicentre Study on Features of the Gut Microbiota of Patients With Critical Chronic Diseases in China",
+        "url": "https://clinicaltrials.gov/study/NCT05638269"
       },
       {
-        "id": "clinicaltrials-gov-assessment-on-effects-of-tongjiang-granule-in-treating-nonerosive-refl",
-        "publishedAt": "2022-04-05",
-        "ageDays": 1700,
-        "title": "Assessment on Effects of Tongjiang Granule in Treating Nonerosive Reflux Disease Overlapping Epigastric Pain Syndrome",
-        "url": "https://clinicaltrials.gov/study/NCT05312463"
+        "id": "pubmed-targeting-mth1-sensitizes-non-small-cell-lung-cancer-cells-to-cisplati",
+        "publishedAt": "2026-Nov-30",
+        "ageDays": 34,
+        "title": "Targeting MTH1 sensitizes non-small cell lung cancer cells to cisplatin by promoting cellular senescence.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43141096/"
       },
       {
-        "id": "pubmed-pulmonary-microbiota-derived-lipopolysaccharide-exacerbates-silica-ind",
-        "publishedAt": "2026-Nov-28",
-        "ageDays": 28,
-        "title": "Pulmonary Microbiota-Derived Lipopolysaccharide Exacerbates Silica-Induced Pulmonary Fibrosis Through Influencing AT2 Senescence Driven by Glutamine Metabolism.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43106556/"
+        "id": "clinicaltrials-gov-phase-iia-randomized-placebo-controlled-trial-mesenchymal-stem-cells",
+        "publishedAt": "2026-09-02",
+        "ageDays": 96,
+        "title": "Phase IIa Randomized Placebo Controlled Trial: Mesenchymal Stem Cells as a Disease-modifying Therapy for Idiopathic Parkinson's Disease",
+        "url": "https://clinicaltrials.gov/study/NCT04506073"
       },
       {
-        "id": "pubmed-a-nano-engineered-intelligent-hydrogel-scaffold-hierarchically-regulat",
-        "publishedAt": "2026-Nov-28",
-        "ageDays": 28,
-        "title": "A Nano-Engineered Intelligent Hydrogel Scaffold Hierarchically Regulates Microenvironment for Cranial Bone Regeneration.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43104787/"
+        "id": "clinicaltrials-gov-effectiveness-of-intravitreal-injection-of-aflibercept-8-mg-in-resista",
+        "publishedAt": "2026-09-16",
+        "ageDays": 82,
+        "title": "Effectiveness of Intravitreal Injection of Aflibercept 8 mg in Resistant Diabetic Macular Edema, Retinal Vein Occlusion and Myopic Choroidal Neovascularisation Patients",
+        "url": "https://clinicaltrials.gov/study/NCT06879301"
       },
       {
-        "id": "pubmed-senescence-driven-immune-dysfunction-in-hepatobiliary-cancer-from-mic",
-        "publishedAt": "2026-Nov-27",
-        "ageDays": 28,
-        "title": "Senescence-Driven Immune Dysfunction in Hepatobiliary Cancer: From Microenvironmental Mechanisms to Therapeutic Insights.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43103656/"
+        "id": "clinicaltrials-gov-role-of-mitochondrial-dysfunction-in-the-occurrence-of-acute-kidney-in",
+        "publishedAt": "2022-02-24",
+        "ageDays": 1747,
+        "title": "Role of Mitochondrial Dysfunction in the Occurrence of Acute Kidney Injury (AKI) in Postoperative Cardiac Surgery",
+        "url": "https://clinicaltrials.gov/study/NCT04125069"
       },
       {
-        "id": "pubmed-procyanidin-c1-attenuates-diabetic-tubular-senescence-and-injury-by-mo",
-        "publishedAt": "2026-Nov-17",
-        "ageDays": 29,
-        "title": "Procyanidin C1 attenuates diabetic tubular senescence and injury by modulating arginase-2/ROS/p53 signaling.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43103160/"
+        "id": "clinicaltrials-gov-identification-of-a-score-for-the-assessment-of-intrapancreatic-fat",
+        "publishedAt": "2025-09-04",
+        "ageDays": 459,
+        "title": "Identification of a Score for the Assessment of Intrapancreatic Fat",
+        "url": "https://clinicaltrials.gov/study/NCT07155473"
       }
     ]
   },
