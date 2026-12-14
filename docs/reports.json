@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:19:04.225942+00:00",
+  "generatedAt": "2026-12-14T16:06:49.214649+00:00",
   "reports": [
     {
       "entry": {
@@ -23346,6 +23346,1182 @@
           }
         ],
         "publishedAt": "2026-12-07T10:19:04.225942+00:00"
+      }
+    },
+    {
+      "entry": {
+        "id": "2026-W51-auto-202612141606",
+        "week": "2026-W51",
+        "issue": 51,
+        "issueLabel": "第51期",
+        "status": "published",
+        "path": "published/2026-W51-auto-202612141606.json",
+        "generatedAt": "2026-12-14T16:06:49.214649+00:00",
+        "publishedAt": "2026-12-14T16:06:49.214649+00:00"
+      },
+      "report": {
+        "schemaVersion": 1,
+        "week": "2026-W51",
+        "issue": 51,
+        "issueLabel": "第51期",
+        "status": "published",
+        "period": {
+          "from": "2026-12-14",
+          "to": "2026-12-20"
+        },
+        "generatedAt": "2026-12-14T16:06:49.214649+00:00",
+        "judgement": "自动采集、自动去重、自动分类和自动发布；读者只需浏览正式周报并提取有用信息。",
+        "opportunities": [],
+        "risks": [],
+        "actions": [],
+        "moduleOrder": [
+          "academic-frontier",
+          "industry-progress",
+          "health-food-competitors",
+          "food-ingredients",
+          "ai-applications"
+        ],
+        "items": [
+          {
+            "id": "pubmed-current-understanding-of-selenoprotein-h-as-a-thioredoxin-like-selenop",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "academic-frontier"
+            ],
+            "primaryModuleId": "academic-frontier",
+            "titleOriginal": "Current understanding of Selenoprotein H as a thioredoxin-like selenoprotein.",
+            "titleZh": "Current understanding of Selenoprotein H as a thioredoxin-like selenoprotein.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43182374/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43182374"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Mar 收录/发布：Current understanding of Selenoprotein H as a thioredoxin-like selenoprotein.",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Current understanding of Selenoprotein H as a thioredoxin-like selenoprotein.",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43182374/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232524+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "pubmed-epigenetic-remodeling-by-exercise-dna-methylation-histone-modificati",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "academic-frontier"
+            ],
+            "primaryModuleId": "academic-frontier",
+            "titleOriginal": "Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "titleZh": "Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43170153/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43170153"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Feb 收录/发布：Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43170153/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.233621+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "crossref-human-interaction-with-artificial-intelligence-in-contexts-of-faith-r",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Human interaction with artificial intelligence in contexts of faith, religiosity, and spirituality: a scoping review of reported psychological outcomes",
+            "titleZh": "Human interaction with artificial intelligence in contexts of faith, religiosity, and spirituality: a scoping review of reported psychological outcomes",
+            "url": "https://doi.org/10.1007/s43681-026-01598-y",
+            "publishedAt": "2026-12-14T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1007/s43681-026-01598-y"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-14 收录/发布：Human interaction with artificial intelligence in contexts of faith, religiosity, and spirituality: a scoping review of reported psychological outcomes",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Human interaction with artificial intelligence in contexts of faith, religiosity, and spirituality: a scoping review of reported psychological outcomes",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1007/s43681-026-01598-y",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.231922+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-impact-of-training-on-worker-performance",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Impact of Training on Worker Performance",
+            "titleZh": "Impact of Training on Worker Performance",
+            "url": "https://doi.org/10.70382/hujhrms.v14i7.096",
+            "publishedAt": "2026-12-14T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.70382/hujhrms.v14i7.096"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-14 收录/发布：Impact of Training on Worker Performance",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Impact of Training on Worker Performance",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.70382/hujhrms.v14i7.096",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.231983+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-divergent-developmental-trajectories-of-attention-problems-in-boys-and",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Divergent Developmental Trajectories of Attention Problems in Boys and Girls: Associations with Parenting Behaviors and Child Executive Function",
+            "titleZh": "Divergent Developmental Trajectories of Attention Problems in Boys and Girls: Associations with Parenting Behaviors and Child Executive Function",
+            "url": "https://doi.org/10.1007/s10578-026-02152-x",
+            "publishedAt": "2026-12-14T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1007/s10578-026-02152-x"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-14 收录/发布：Divergent Developmental Trajectories of Attention Problems in Boys and Girls: Associations with Parenting Behaviors and Child Executive Function",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Divergent Developmental Trajectories of Attention Problems in Boys and Girls: Associations with Parenting Behaviors and Child Executive Function",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1007/s10578-026-02152-x",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232032+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-development-of-a-cbt-based-intervention-tailored-for-severity-cbt-ts",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Development of a CBT-based intervention tailored for severity (CBT-ts) for anxiety and depression including psychotic experiences in NHS Talking Therapies services",
+            "titleZh": "Development of a CBT-based intervention tailored for severity (CBT-ts) for anxiety and depression including psychotic experiences in NHS Talking Therapies services",
+            "url": "https://doi.org/10.1017/s1352465826101490",
+            "publishedAt": "2026-12-14T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1017/s1352465826101490"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-14 收录/发布：Development of a CBT-based intervention tailored for severity (CBT-ts) for anxiety and depression including psychotic experiences in NHS Talking Therapies services",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Development of a CBT-based intervention tailored for severity (CBT-ts) for anxiety and depression including psychotic experiences in NHS Talking Therapies services",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1017/s1352465826101490",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232077+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-effect-of-a-nurse-led-perma-based-positive-psychology-intervention-on",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Effect of a Nurse-Led PERMA-Based Positive Psychology Intervention on Psychological Well-Being and Rehabilitation Adherence in Stroke Survivors: A Randomized Controlled Trial",
+            "titleZh": "Effect of a Nurse-Led PERMA-Based Positive Psychology Intervention on Psychological Well-Being and Rehabilitation Adherence in Stroke Survivors: A Randomized Controlled Trial",
+            "url": "https://doi.org/10.21203/rs.3.rs-11538713/v1",
+            "publishedAt": "2026-12-14T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.21203/rs.3.rs-11538713/v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-14 收录/发布：Effect of a Nurse-Led PERMA-Based Positive Psychology Intervention on Psychological Well-Being and Rehabilitation Adherence in Stroke Survivors: A Randomized Controlled Trial",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Effect of a Nurse-Led PERMA-Based Positive Psychology Intervention on Psychological Well-Being and Rehabilitation Adherence in Stroke Survivors: A Randomized Controlled Trial",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.21203/rs.3.rs-11538713/v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232117+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-family-responsive-dyadic-nursing-and-patient-caregiver-outcomes-in-old",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Family-responsive dyadic nursing and patient–caregiver outcomes in older adults with chronic conditions: a multicentre retrospective propensity score–matched cohort study",
+            "titleZh": "Family-responsive dyadic nursing and patient–caregiver outcomes in older adults with chronic conditions: a multicentre retrospective propensity score–matched cohort study",
+            "url": "https://doi.org/10.3389/fpubh.2026.1977116",
+            "publishedAt": "2026-12-14T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.3389/fpubh.2026.1977116"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-14 收录/发布：Family-responsive dyadic nursing and patient–caregiver outcomes in older adults with chronic conditions: a multicentre retrospective propensity score–matched cohort study",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Family-responsive dyadic nursing and patient–caregiver outcomes in older adults with chronic conditions: a multicentre retrospective propensity score–matched cohort study",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.3389/fpubh.2026.1977116",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232244+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-risk-factors-of-venous-thromboembolism-in-women-during-hormonal-exposu",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "health-food-competitors"
+            ],
+            "primaryModuleId": "health-food-competitors",
+            "titleOriginal": "Risk Factors of Venous Thromboembolism in Women During Hormonal Exposure",
+            "titleZh": "Risk Factors of Venous Thromboembolism in Women During Hormonal Exposure",
+            "url": "https://clinicaltrials.gov/study/NCT03206372",
+            "publishedAt": "2026-12-10T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT03206372"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-10 收录/发布：Risk Factors of Venous Thromboembolism in Women During Hormonal Exposure",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.9,
+              "actionability": 8.4
+            },
+            "significance": "更新企业/品牌池，记录产品、原料、功效宣称、证据与渠道动作：Risk Factors of Venous Thromboembolism in Women During Hormonal Exposure",
+            "recommendedAction": "更新企业档案，记录品牌、产品、成分、功效宣称、证据等级和商业动作。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT03206372",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.233783+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-abbott-structural-heart-device-registry",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "health-food-competitors"
+            ],
+            "primaryModuleId": "health-food-competitors",
+            "titleOriginal": "Abbott Structural Heart Device Registry",
+            "titleZh": "Abbott Structural Heart Device Registry",
+            "url": "https://clinicaltrials.gov/study/NCT06590467",
+            "publishedAt": "2026-12-10T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT06590467"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-10 收录/发布：Abbott Structural Heart Device Registry",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.9,
+              "actionability": 8.4
+            },
+            "significance": "更新企业/品牌池，记录产品、原料、功效宣称、证据与渠道动作：Abbott Structural Heart Device Registry",
+            "recommendedAction": "更新企业档案，记录品牌、产品、成分、功效宣称、证据等级和商业动作。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT06590467",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.234033+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-mirikizumab-and-tirzepatide-administered-in-adult-participants-with-mo",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "health-food-competitors"
+            ],
+            "primaryModuleId": "health-food-competitors",
+            "titleOriginal": "Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
+            "titleZh": "Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
+            "url": "https://clinicaltrials.gov/study/NCT06937099",
+            "publishedAt": "2026-12-04T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT06937099"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-04 收录/发布：Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.5,
+              "actionability": 8.4
+            },
+            "significance": "更新企业/品牌池，记录产品、原料、功效宣称、证据与渠道动作：Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
+            "recommendedAction": "更新企业档案，记录品牌、产品、成分、功效宣称、证据等级和商业动作。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT06937099",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.233297+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-assessment-of-customized-bimodal-stimulation-for-tinnitus",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "industry-progress"
+            ],
+            "primaryModuleId": "industry-progress",
+            "titleOriginal": "Assessment of Customized Bimodal Stimulation for Tinnitus",
+            "titleZh": "Assessment of Customized Bimodal Stimulation for Tinnitus",
+            "url": "https://clinicaltrials.gov/study/NCT07092033",
+            "publishedAt": "2026-11-30T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07092033"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-11-30 收录/发布：Assessment of Customized Bimodal Stimulation for Tinnitus",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.3,
+              "actionability": 8.4
+            },
+            "significance": "提取原料名称、剂量、规范、安全性和人体证据设计，判断是否值得进入原料库：Assessment of Customized Bimodal Stimulation for Tinnitus",
+            "recommendedAction": "整理原料名、适用人群、剂量、法规状态和证据设计，标注是否可进入后续深挖。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07092033",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.233801+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "food-ingredients"
+            ]
+          },
+          {
+            "id": "pubmed-effects-of-in-ovo-injection-of-basil-essential-oil-on-growth-performan",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Effects of in ovo injection of basil essential oil on growth performance, antioxidant and immune gene expression, and tight junction integrity under corticosterone induced stress in Japanese quail.",
+            "titleZh": "Effects of in ovo injection of basil essential oil on growth performance, antioxidant and immune gene expression, and tight junction integrity under corticosterone induced stress in Japanese quail.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43182390/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43182390"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Mar 收录/发布：Effects of in ovo injection of basil essential oil on growth performance, antioxidant and immune gene expression, and tight junction integrity under corticosterone induced stress in Japanese quail.",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Effects of in ovo injection of basil essential oil on growth performance, antioxidant and immune gene expression, and tight junction integrity under corticosterone induced stress in Japanese quail.",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43182390/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.233017+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-systemic-and-topical-geroprotective-rejuvenation-assessed-by-start-res",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Systemic and Topical Geroprotective Rejuvenation Assessed by START/REST Aging Clocks",
+            "titleZh": "Systemic and Topical Geroprotective Rejuvenation Assessed by START/REST Aging Clocks",
+            "url": "https://clinicaltrials.gov/study/NCT07888595",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07888595"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-11 收录/发布：Systemic and Topical Geroprotective Rejuvenation Assessed by START/REST Aging Clocks",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Systemic and Topical Geroprotective Rejuvenation Assessed by START/REST Aging Clocks",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07888595",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.233354+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-containing-rogue-ai-swarms-with-defender-agents",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Containing Rogue AI Swarms with Defender Agents",
+            "titleZh": "Containing Rogue AI Swarms with Defender Agents",
+            "url": "http://arxiv.org/abs/2612.18956v1",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.18956v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-11 收录/发布：Containing Rogue AI Swarms with Defender Agents",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Containing Rogue AI Swarms with Defender Agents",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.18956v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232139+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-molly-jl-flexible-fast-and-differentiable-molecular-simulation",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Molly.jl: flexible, fast and differentiable molecular simulation",
+            "titleZh": "Molly.jl: flexible, fast and differentiable molecular simulation",
+            "url": "http://arxiv.org/abs/2612.18790v1",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.18790v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-11 收录/发布：Molly.jl: flexible, fast and differentiable molecular simulation",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Molly.jl: flexible, fast and differentiable molecular simulation",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.18790v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232156+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-benchmarking-language-models-on-registered-clinical-trial-analyses",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+            "titleZh": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+            "url": "http://arxiv.org/abs/2612.18692v1",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.18692v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-11 收录/发布：Benchmarking Language Models on Registered Clinical Trial Analyses",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Benchmarking Language Models on Registered Clinical Trial Analyses",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.18692v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232172+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-conformity-and-independence-in-collective-search",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Conformity and Independence in Collective Search",
+            "titleZh": "Conformity and Independence in Collective Search",
+            "url": "http://arxiv.org/abs/2612.18675v1",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.18675v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-11 收录/发布：Conformity and Independence in Collective Search",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Conformity and Independence in Collective Search",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.18675v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232187+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-unraveling-the-fractional-sis-epidemic-process",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Unraveling the fractional SIS epidemic process",
+            "titleZh": "Unraveling the fractional SIS epidemic process",
+            "url": "http://arxiv.org/abs/2612.18652v1",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.18652v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-11 收录/发布：Unraveling the fractional SIS epidemic process",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Unraveling the fractional SIS epidemic process",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.18652v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232203+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-archeone-3d-grounding-any-3d-object-in-the-wild",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+            "titleZh": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+            "url": "http://arxiv.org/abs/2612.19038v1",
+            "publishedAt": "2026-12-11T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.19038v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-11 收录/发布：ArcheOne-3D: Grounding Any 3D Object in the Wild",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：ArcheOne-3D: Grounding Any 3D Object in the Wild",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.19038v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-14T16:06:49.232396+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          }
+        ],
+        "topItemIds": [
+          "pubmed-effects-of-in-ovo-injection-of-basil-essential-oil-on-growth-performan",
+          "pubmed-current-understanding-of-selenoprotein-h-as-a-thioredoxin-like-selenop",
+          "pubmed-epigenetic-remodeling-by-exercise-dna-methylation-histone-modificati",
+          "clinicaltrials-gov-systemic-and-topical-geroprotective-rejuvenation-assessed-by-start-res",
+          "clinicaltrials-gov-risk-factors-of-venous-thromboembolism-in-women-during-hormonal-exposu",
+          "clinicaltrials-gov-abbott-structural-heart-device-registry",
+          "crossref-human-interaction-with-artificial-intelligence-in-contexts-of-faith-r",
+          "crossref-impact-of-training-on-worker-performance",
+          "crossref-divergent-developmental-trajectories-of-attention-problems-in-boys-and",
+          "crossref-development-of-a-cbt-based-intervention-tailored-for-severity-cbt-ts"
+        ],
+        "coverage": [
+          {
+            "sourceId": "automated-weekly-pipeline",
+            "status": "ok",
+            "attempts": 1,
+            "checkedAt": "2026-12-14T16:06:49.214649+00:00",
+            "itemCount": 20,
+            "recordErrors": 0,
+            "pageErrors": 0,
+            "recencyWindowDays": 14
+          }
+        ],
+        "publishedAt": "2026-12-14T16:06:49.214649+00:00"
       }
     }
   ]

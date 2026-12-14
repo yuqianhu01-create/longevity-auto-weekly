@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:19:04.190262+00:00",
+  "generatedAt": "2026-12-14T16:06:49.165240+00:00",
   "searchTaskCount": 348,
-  "candidateCount": 261,
+  "candidateCount": 268,
   "discoveryWindowDays": 14,
   "searchPlanQuality": {
     "missingSearchUrls": [],
@@ -28,218 +28,218 @@
     }
   },
   "candidateRecency": {
-    "datedCandidateCount": 236,
-    "staleCandidateCount": 141,
+    "datedCandidateCount": 254,
+    "staleCandidateCount": 136,
     "staleCandidates": [
       {
-        "id": "pubmed-plasma-proteomic-biomarker-assisted-diagnosis-and-prognosis-of-acute-a",
-        "publishedAt": "2026-Nov-30",
-        "ageDays": 34,
-        "title": "Plasma proteomic biomarker-assisted diagnosis and prognosis of acute aortic dissection.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43142942/"
+        "id": "clinicaltrials-gov-long-term-fasting-multi-system-adaptations-in-humans",
+        "publishedAt": "2023-02-08",
+        "ageDays": 1405,
+        "title": "Long-term Fasting: Multi-system Adaptations in Humans",
+        "url": "https://clinicaltrials.gov/study/NCT05031598"
       },
       {
-        "id": "pubmed-mandarin-speech-biomarkers-for-cognitive-impairment-screening-in-commu",
-        "publishedAt": "2026-Nov-30",
-        "ageDays": 34,
-        "title": "Mandarin speech biomarkers for cognitive impairment screening in community-dwelling older adults.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43138492/"
+        "id": "clinicaltrials-gov-lpd3-5-intervention-study-in-older-adults-lisa-i-trial",
+        "publishedAt": "2026-08-31",
+        "ageDays": 105,
+        "title": "LpD3.5 Intervention Study in Older Adults- LISA-I Trial",
+        "url": "https://clinicaltrials.gov/study/NCT07794956"
       },
       {
-        "id": "clinicaltrials-gov-the-calerie-legacy-study",
-        "publishedAt": "2026-06-09",
-        "ageDays": 181,
-        "title": "The CALERIE™ Legacy Study",
-        "url": "https://clinicaltrials.gov/study/NCT05651620"
+        "id": "clinicaltrials-gov-precision-nutrition-to-improve-cardiometabolic-health-with-dietary-po",
+        "publishedAt": "2026-11-09",
+        "ageDays": 35,
+        "title": "Precision Nutrition to Improve Cardiometabolic Health With Dietary (Poly)Phenols",
+        "url": "https://clinicaltrials.gov/study/NCT06347094"
       },
       {
-        "id": "clinicaltrials-gov-older-adults-recovery-dynamics-after-cardiac-surgery",
-        "publishedAt": "2026-08-28",
-        "ageDays": 101,
-        "title": "Older Adults' Recovery Dynamics After Cardiac Surgery",
-        "url": "https://clinicaltrials.gov/study/NCT07793708"
+        "id": "clinicaltrials-gov-human-muscle-gene-expression-profiles-in-young-and-old-men",
+        "publishedAt": "2009-06-11",
+        "ageDays": 6395,
+        "title": "Human Muscle Gene Expression Profiles in Young and Old Men",
+        "url": "https://clinicaltrials.gov/study/NCT00725166"
       },
       {
-        "id": "clinicaltrials-gov-the-effect-of-pre-exercise-feeding-on-bone-turnover-biomarkers",
-        "publishedAt": "2024-08-13",
-        "ageDays": 846,
-        "title": "The Effect of Pre-exercise Feeding on Bone Turnover Biomarkers",
-        "url": "https://clinicaltrials.gov/study/NCT06550466"
+        "id": "clinicaltrials-gov-the-intervention-of-psychobiotics-in-patients-with-anxiety-disorders",
+        "publishedAt": "2025-12-05",
+        "ageDays": 374,
+        "title": "The Intervention of Psychobiotics in Patients With Anxiety Disorders",
+        "url": "https://clinicaltrials.gov/study/NCT05964231"
       },
       {
-        "id": "clinicaltrials-gov-can-lifestyle-changes-reverse-early-stage-alzheimer-s-disease",
-        "publishedAt": "2022-09-15",
-        "ageDays": 1544,
-        "title": "Can Lifestyle Changes Reverse Early-Stage Alzheimer's Disease",
-        "url": "https://clinicaltrials.gov/study/NCT04606420"
+        "id": "clinicaltrials-gov-nutritional-intervention-for-age-related-muscular-function-and-strengt",
+        "publishedAt": "2014-09-17",
+        "ageDays": 4471,
+        "title": "Nutritional Intervention for Age-related Muscular Function and Strength Losses",
+        "url": "https://clinicaltrials.gov/study/NCT00874575"
       },
       {
-        "id": "clinicaltrials-gov-exploratory-study-on-the-role-of-vitamin-c-in-promoting-health-in-midd",
-        "publishedAt": "2025-06-27",
-        "ageDays": 528,
-        "title": "Exploratory Study on the Role of Vitamin C in Promoting Health in Middle-Aged and Elderly Adults",
-        "url": "https://clinicaltrials.gov/study/NCT06794255"
+        "id": "clinicaltrials-gov-methicillin-resistant-staphylococcus-aureus-mrsa-skin-and-soft-tissu",
+        "publishedAt": "2023-02-03",
+        "ageDays": 1410,
+        "title": "Methicillin-resistant Staphylococcus Aureus (MRSA) Skin and Soft Tissue Infection (SSTI) Prevention in Military Trainees",
+        "url": "https://clinicaltrials.gov/study/NCT01105767"
       },
       {
-        "id": "clinicaltrials-gov-covid-19-infection-and-pulmonary-distress-treatment-with-zanubrutinib",
-        "publishedAt": "2024-10-26",
-        "ageDays": 772,
-        "title": "Covid-19 Infection and Pulmonary Distress Treatment With Zanubrutinib in Hospitalized Participants",
-        "url": "https://clinicaltrials.gov/study/NCT04382586"
+        "id": "clinicaltrials-gov-the-impact-of-vaccination-on-severity-of-illness-in-covid-19",
+        "publishedAt": "2021-09-30",
+        "ageDays": 1901,
+        "title": "The Impact of Vaccination on Severity of Illness in COVID-19",
+        "url": "https://clinicaltrials.gov/study/NCT04912700"
       },
       {
-        "id": "clinicaltrials-gov-progressing-home-health-rehabilitation-for-older-adults",
-        "publishedAt": "2024-03-07",
-        "ageDays": 1005,
-        "title": "Progressing Home Health Rehabilitation for Older Adults",
-        "url": "https://clinicaltrials.gov/study/NCT02905370"
+        "id": "clinicaltrials-gov-comparison-of-zinc-and-probiotics-on-neonates-with-indirect-hyperbilir",
+        "publishedAt": "2025-08-05",
+        "ageDays": 496,
+        "title": "COMPARISON OF ZINC AND PROBIOTICS ON NEONATES WITH INDIRECT HYPERBILIRUBINEMIA UNDERGOING PHOTOTHERAPY",
+        "url": "https://clinicaltrials.gov/study/NCT07102836"
       },
       {
-        "id": "clinicaltrials-gov-effectiveness-of-reanimator-muller-in-patients-with-chest-tube",
-        "publishedAt": "2015-06-15",
-        "ageDays": 4193,
-        "title": "Effectiveness of Reanimator Muller in Patients With Chest Tube",
-        "url": "https://clinicaltrials.gov/study/NCT02472041"
+        "id": "clinicaltrials-gov-daily-magnesium-treatment-of-patients-with-chronic-obstructive-pulmona",
+        "publishedAt": "2013-09-04",
+        "ageDays": 4849,
+        "title": "Daily Magnesium-treatment of Patients With Chronic Obstructive Pulmonary Disease",
+        "url": "https://clinicaltrials.gov/study/NCT01118936"
       },
       {
-        "id": "clinicaltrials-gov-study-to-monitor-the-occurrence-of-viral-variants-in-patients-with-com",
-        "publishedAt": "2026-10-06",
-        "ageDays": 62,
-        "title": "Study to Monitor the Occurrence of Viral Variants in Patients With Compromised Immune Systems Being Treated for COVID-19",
-        "url": "https://clinicaltrials.gov/study/NCT05305651"
+        "id": "clinicaltrials-gov-bioavailabity-of-the-major-metabolites-of-a-botanical-extract-in-heal",
+        "publishedAt": "2023-04-13",
+        "ageDays": 1341,
+        "title": "Bioavailabity of the Major Metabolites of a Botanical Extract, in Healthy Adults",
+        "url": "https://clinicaltrials.gov/study/NCT05098093"
       },
       {
-        "id": "clinicaltrials-gov-high-dose-vitamin-d-supplementation-and-exercise-effects-on-vitamin-d",
-        "publishedAt": "2025-12-30",
-        "ageDays": 342,
-        "title": "High-Dose Vitamin D Supplementation and Exercise Effects on Vitamin D Metabolites in Professional Football Players",
-        "url": "https://clinicaltrials.gov/study/NCT07310329"
+        "id": "clinicaltrials-gov-safety-tolerability-and-pharmacokinetics-of-cdd-2101-in-health-volunt",
+        "publishedAt": "2024-08-26",
+        "ageDays": 840,
+        "title": "Safety, Tolerability and Pharmacokinetics of CDD-2101 in Health Volunteers",
+        "url": "https://clinicaltrials.gov/study/NCT06570668"
       },
       {
-        "id": "clinicaltrials-gov-study-to-reinforce-immunity-stri-phase-2-clinical-trial",
-        "publishedAt": "2022-09-09",
-        "ageDays": 1550,
-        "title": "Study to Reinforce Immunity (STRI) Phase 2 Clinical Trial",
-        "url": "https://clinicaltrials.gov/study/NCT05046561"
+        "id": "clinicaltrials-gov-a-trial-of-a-botanical-drug-containing-east-indian-sandalwood-oil-eis",
+        "publishedAt": "2021-11-19",
+        "ageDays": 1851,
+        "title": "A Trial of a Botanical Drug Containing East Indian Sandalwood Oil (EISO) for the Treatment of Oral Mucositis",
+        "url": "https://clinicaltrials.gov/study/NCT02399228"
       },
       {
-        "id": "clinicaltrials-gov-eat-ing-enhancing-anticancer-treatment-safety-via-immunomodulatory-nu",
-        "publishedAt": "2026-05-15",
-        "ageDays": 206,
-        "title": "EAT-ING: Enhancing Anticancer Treatment Safety Via Immunomodulatory Nutritional Support in Advanced Gastrointestinal Cancers",
-        "url": "https://clinicaltrials.gov/study/NCT07590622"
+        "id": "clinicaltrials-gov-efficacy-and-safety-of-a-topical-botanical-extract-formulation-for-ski",
+        "publishedAt": "2026-11-09",
+        "ageDays": 35,
+        "title": "Efficacy and Safety of a Topical Botanical Extract Formulation for Skin Barrier Repair",
+        "url": "https://clinicaltrials.gov/study/NCT07645339"
       },
       {
-        "id": "clinicaltrials-gov-safety-and-efficacy-of-t89-in-the-prevention-and-treatment-of-adults-w",
-        "publishedAt": "2024-08-13",
-        "ageDays": 846,
-        "title": "Safety and Efficacy of T89 in the Prevention and Treatment of Adults With Acute Mountain Sickness (AMS)",
-        "url": "https://clinicaltrials.gov/study/NCT04993729"
+        "id": "clinicaltrials-gov-study-of-ear-comfort-ear-drops-to-treat-aoe-cases-compared-to-dexotic",
+        "publishedAt": "2013-07-09",
+        "ageDays": 4906,
+        "title": "Study of Ear Comfort Ear Drops to Treat AOE Cases Compared to DexOtic & Otidin(R)",
+        "url": "https://clinicaltrials.gov/study/NCT01584271"
       },
       {
-        "id": "clinicaltrials-gov-application-of-chinese-herbal-complementary-and-alternative-medicine",
-        "publishedAt": "2026-03-27",
-        "ageDays": 255,
-        "title": "Application of Chinese Herbal Complementary and Alternative Medicine (CAM) to Improve Human Health and to Further Botanical and Horticultural Sciences",
-        "url": "https://clinicaltrials.gov/study/NCT04650256"
+        "id": "clinicaltrials-gov-effects-of-plant-stanols-on-immune-function-in-asthma-patients",
+        "publishedAt": "2014-01-10",
+        "ageDays": 4721,
+        "title": "Effects of Plant Stanols on Immune Function in Asthma Patients",
+        "url": "https://clinicaltrials.gov/study/NCT01715675"
       },
       {
-        "id": "clinicaltrials-gov-clinical-trial-to-survey-results-of-flourish-vaginal-care-system-for-r",
+        "id": "clinicaltrials-gov-function-of-catecholamines-in-the-brain-during-depression",
+        "publishedAt": "2017-07-02",
+        "ageDays": 3452,
+        "title": "Function of Catecholamines in the Brain During Depression",
+        "url": "https://clinicaltrials.gov/study/NCT00082030"
+      },
+      {
+        "id": "clinicaltrials-gov-evaluation-of-the-effect-of-gluten-free-diet-and-mediterranean-diet",
         "publishedAt": "2023-07-18",
-        "ageDays": 1238,
-        "title": "Clinical Trial to Survey Results of Flourish Vaginal Care System for Recurrent Bacterial Vaginosis",
-        "url": "https://clinicaltrials.gov/study/NCT03734523"
+        "ageDays": 1245,
+        "title": "Evaluation of the Effect of Gluten-Free Diet and Mediterranean Diet",
+        "url": "https://clinicaltrials.gov/study/NCT05949671"
       },
       {
-        "id": "clinicaltrials-gov-combined-behavioral-and-analgesic-trial-for-fibromyalgia",
-        "publishedAt": "2019-06-26",
-        "ageDays": 2721,
-        "title": "Combined Behavioral and Analgesic Trial for Fibromyalgia",
-        "url": "https://clinicaltrials.gov/study/NCT01598753"
+        "id": "clinicaltrials-gov-donor-versus-autologous-fecal-microbiota-transplantation-for-irritable",
+        "publishedAt": "2024-02-26",
+        "ageDays": 1022,
+        "title": "Donor Versus Autologous Fecal Microbiota Transplantation for Irritable Bowel Syndrome",
+        "url": "https://clinicaltrials.gov/study/NCT04691544"
       },
       {
-        "id": "clinicaltrials-gov-mobile-weight-loss-intervention-for-adolescent-and-young-adult-cancer",
-        "publishedAt": "2025-10-27",
-        "ageDays": 406,
-        "title": "Mobile Weight Loss Intervention for Adolescent and Young Adult Cancer Survivors",
-        "url": "https://clinicaltrials.gov/study/NCT06171945"
+        "id": "clinicaltrials-gov-apa-on-sleep-quality-in-women-with-pcos",
+        "publishedAt": "2023-08-28",
+        "ageDays": 1204,
+        "title": "APA on Sleep Quality in Women With PCOS",
+        "url": "https://clinicaltrials.gov/study/NCT06009172"
       },
       {
-        "id": "clinicaltrials-gov-chlorophyllin-tablets-for-urinary-bleeding-following-radiation-therapy",
-        "publishedAt": "2022-04-27",
-        "ageDays": 1685,
-        "title": "Chlorophyllin Tablets for Urinary Bleeding Following Radiation Therapy for Cancers of Pelvic Organs",
-        "url": "https://clinicaltrials.gov/study/NCT05348239"
+        "id": "clinicaltrials-gov-the-effects-of-a-line-dance-program-on-cognitive-function-physical-fu",
+        "publishedAt": "2025-07-10",
+        "ageDays": 522,
+        "title": "The Effects of a Line Dance Program on Cognitive Function, Physical Function, and Quality of Life in Older Adults With Mild Cognitive Impairment",
+        "url": "https://clinicaltrials.gov/study/NCT07058844"
       },
       {
-        "id": "clinicaltrials-gov-transanal-versus-laparoscopic-total-mesorectal-excision-for-rectal-can",
-        "publishedAt": "2026-10-16",
-        "ageDays": 52,
-        "title": "Transanal Versus Laparoscopic Total Mesorectal Excision For Rectal Cancer",
-        "url": "https://clinicaltrials.gov/study/NCT02966483"
+        "id": "clinicaltrials-gov-study-of-mcla-129-a-human-bispecific-egfr-and-cmet-antibody-in-patie",
+        "publishedAt": "2026-02-10",
+        "ageDays": 307,
+        "title": "Study of MCLA-129, a Human Bispecific EGFR and cMet Antibody, in Patients With Advanced NSCLC and Other Solid Tumors",
+        "url": "https://clinicaltrials.gov/study/NCT04930432"
       },
       {
-        "id": "clinicaltrials-gov-randomized-control-trial-of-using-tongue-acupuncture-in-autistic-spect",
-        "publishedAt": "2006-10-20",
-        "ageDays": 7353,
-        "title": "Randomized Control Trial of Using Tongue Acupuncture in Autistic Spectrum Disorder Using PET Scan for Clinical Correlation",
-        "url": "https://clinicaltrials.gov/study/NCT00355329"
+        "id": "clinicaltrials-gov-chinese-medicine-for-patients-with-lcovid-19-symptoms",
+        "publishedAt": "2026-07-27",
+        "ageDays": 140,
+        "title": "Chinese Medicine for Patients With LCOVID-19 Symptoms",
+        "url": "https://clinicaltrials.gov/study/NCT04924881"
       },
       {
-        "id": "clinicaltrials-gov-health-related-quality-of-life-intervention-in-survivors-of-breast-and",
-        "publishedAt": "2020-06-16",
-        "ageDays": 2365,
-        "title": "Health-related Quality of Life-intervention in Survivors of Breast and Other Cancers Experiencing Cancer-related Fatigue Using Traditional Chinese Medicine: The HERBAL Trial",
-        "url": "https://clinicaltrials.gov/study/NCT04104113"
+        "id": "clinicaltrials-gov-microvascular-angina-intervention-with-compound-danshen-dripping-pill",
+        "publishedAt": "2023-10-23",
+        "ageDays": 1148,
+        "title": "Microvascular Angina Intervention With Compound Danshen Dripping Pill (MAIDS)",
+        "url": "https://clinicaltrials.gov/study/NCT06092736"
       },
       {
-        "id": "clinicaltrials-gov-effects-of-particulate-matter-on-the-pulmonary-function-and-acute-exac",
-        "publishedAt": "2021-09-21",
-        "ageDays": 1903,
-        "title": "Effects of Particulate Matter on the Pulmonary Function and Acute Exacerbation of COPD and Asthma",
-        "url": "https://clinicaltrials.gov/study/NCT03193879"
+        "id": "clinicaltrials-gov-trigeminal-nerve-stimulation-for-children-with-prenatal-alcohol-exposu",
+        "publishedAt": "2026-10-27",
+        "ageDays": 48,
+        "title": "Trigeminal Nerve Stimulation for Children With Prenatal Alcohol Exposure",
+        "url": "https://clinicaltrials.gov/study/NCT06847165"
       },
       {
-        "id": "clinicaltrials-gov-a-multicentre-study-on-features-of-the-gut-microbiota-of-patients-with",
-        "publishedAt": "2024-07-29",
-        "ageDays": 861,
-        "title": "A Multicentre Study on Features of the Gut Microbiota of Patients With Critical Chronic Diseases in China",
-        "url": "https://clinicaltrials.gov/study/NCT05638269"
+        "id": "clinicaltrials-gov-using-large-area-low-level-light-therapy-for-treating-adhesive-capsuli",
+        "publishedAt": "2023-10-31",
+        "ageDays": 1140,
+        "title": "Using Large-area Low-level Light Therapy for Treating Adhesive Capsulitis of the Shoulder",
+        "url": "https://clinicaltrials.gov/study/NCT06004609"
       },
       {
-        "id": "pubmed-targeting-mth1-sensitizes-non-small-cell-lung-cancer-cells-to-cisplati",
-        "publishedAt": "2026-Nov-30",
-        "ageDays": 34,
-        "title": "Targeting MTH1 sensitizes non-small cell lung cancer cells to cisplatin by promoting cellular senescence.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43141096/"
+        "id": "clinicaltrials-gov-jockey-club-precision-prevention-programme-on-young-onset-diabetes",
+        "publishedAt": "2025-03-19",
+        "ageDays": 635,
+        "title": "Jockey Club Precision Prevention Programme on Young Onset Diabetes",
+        "url": "https://clinicaltrials.gov/study/NCT06693934"
       },
       {
-        "id": "clinicaltrials-gov-phase-iia-randomized-placebo-controlled-trial-mesenchymal-stem-cells",
-        "publishedAt": "2026-09-02",
-        "ageDays": 96,
-        "title": "Phase IIa Randomized Placebo Controlled Trial: Mesenchymal Stem Cells as a Disease-modifying Therapy for Idiopathic Parkinson's Disease",
-        "url": "https://clinicaltrials.gov/study/NCT04506073"
+        "id": "clinicaltrials-gov-long-term-beta-thalassemia-treatment-findings-from-the-extension-peri",
+        "publishedAt": "2025-05-30",
+        "ageDays": 563,
+        "title": "Long Term Beta Thalassemia Treatment: Findings From The Extension Period",
+        "url": "https://clinicaltrials.gov/study/NCT06490601"
       },
       {
-        "id": "clinicaltrials-gov-effectiveness-of-intravitreal-injection-of-aflibercept-8-mg-in-resista",
-        "publishedAt": "2026-09-16",
-        "ageDays": 82,
-        "title": "Effectiveness of Intravitreal Injection of Aflibercept 8 mg in Resistant Diabetic Macular Edema, Retinal Vein Occlusion and Myopic Choroidal Neovascularisation Patients",
-        "url": "https://clinicaltrials.gov/study/NCT06879301"
+        "id": "clinicaltrials-gov-butylphthalide-for-cognitive-impairment-in-elderly-patients-with-focal",
+        "publishedAt": "2025-09-25",
+        "ageDays": 445,
+        "title": "Butylphthalide for Cognitive Impairment in Elderly Patients With Focal Epilepsy",
+        "url": "https://clinicaltrials.gov/study/NCT07193277"
       },
       {
-        "id": "clinicaltrials-gov-role-of-mitochondrial-dysfunction-in-the-occurrence-of-acute-kidney-in",
-        "publishedAt": "2022-02-24",
-        "ageDays": 1747,
-        "title": "Role of Mitochondrial Dysfunction in the Occurrence of Acute Kidney Injury (AKI) in Postoperative Cardiac Surgery",
-        "url": "https://clinicaltrials.gov/study/NCT04125069"
-      },
-      {
-        "id": "clinicaltrials-gov-identification-of-a-score-for-the-assessment-of-intrapancreatic-fat",
-        "publishedAt": "2025-09-04",
-        "ageDays": 459,
-        "title": "Identification of a Score for the Assessment of Intrapancreatic Fat",
-        "url": "https://clinicaltrials.gov/study/NCT07155473"
+        "id": "clinicaltrials-gov-diet-in-altering-disease-progression-in-patients-with-prostate-cancer",
+        "publishedAt": "2023-03-21",
+        "ageDays": 1364,
+        "title": "Diet in Altering Disease Progression in Patients With Prostate Cancer on Active Surveillance",
+        "url": "https://clinicaltrials.gov/study/NCT01238172"
       }
     ]
   },
