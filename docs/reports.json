@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T16:06:49.214649+00:00",
+  "generatedAt": "2026-12-21T07:41:04.920276+00:00",
   "reports": [
     {
       "entry": {
@@ -24522,6 +24522,1015 @@
           }
         ],
         "publishedAt": "2026-12-14T16:06:49.214649+00:00"
+      }
+    },
+    {
+      "entry": {
+        "id": "2026-W52-auto-202612210741",
+        "week": "2026-W52",
+        "issue": 52,
+        "issueLabel": "第52期",
+        "status": "published",
+        "path": "published/2026-W52-auto-202612210741.json",
+        "generatedAt": "2026-12-21T07:41:04.920276+00:00",
+        "publishedAt": "2026-12-21T07:41:04.920276+00:00"
+      },
+      "report": {
+        "schemaVersion": 1,
+        "week": "2026-W52",
+        "issue": 52,
+        "issueLabel": "第52期",
+        "status": "published",
+        "period": {
+          "from": "2026-12-21",
+          "to": "2026-12-27"
+        },
+        "generatedAt": "2026-12-21T07:41:04.920276+00:00",
+        "judgement": "自动采集、自动去重、自动分类和自动发布；读者只需浏览正式周报并提取有用信息。",
+        "opportunities": [],
+        "risks": [],
+        "actions": [],
+        "moduleOrder": [
+          "academic-frontier",
+          "industry-progress",
+          "health-food-competitors",
+          "food-ingredients",
+          "ai-applications"
+        ],
+        "items": [
+          {
+            "id": "pubmed-β-methylamino-l-alanine-bmaa-induces-a-pre-senescent-state-in-human",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "academic-frontier"
+            ],
+            "primaryModuleId": "academic-frontier",
+            "titleOriginal": "β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone.",
+            "titleZh": "β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43214514/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43214514"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Mar 收录/发布：β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone.",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone.",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43214514/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.934246+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "pubmed-epigenetic-remodeling-by-exercise-dna-methylation-histone-modificati",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "academic-frontier"
+            ],
+            "primaryModuleId": "academic-frontier",
+            "titleOriginal": "Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "titleZh": "Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43170153/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43170153"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Feb 收录/发布：Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Epigenetic remodeling by exercise: DNA methylation, histone modifications and chromatin dynamics in skeletal muscle adaptation (Review).",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43170153/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.935028+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "crossref-mitochondria-associated-endoplasmic-reticulum-membranes-mams-molecu",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Mitochondria-associated endoplasmic reticulum membranes (MAMs): molecular mechanisms and therapeutic implications in human diseases",
+            "titleZh": "Mitochondria-associated endoplasmic reticulum membranes (MAMs): molecular mechanisms and therapeutic implications in human diseases",
+            "url": "https://doi.org/10.3389/fcell.2026.2022920",
+            "publishedAt": "2026-12-21T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.3389/fcell.2026.2022920"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-21 收录/发布：Mitochondria-associated endoplasmic reticulum membranes (MAMs): molecular mechanisms and therapeutic implications in human diseases",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Mitochondria-associated endoplasmic reticulum membranes (MAMs): molecular mechanisms and therapeutic implications in human diseases",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.3389/fcell.2026.2022920",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933833+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-bead-a-human-in-the-loop-agentic-framework-for-explainable-and-prospe",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "BEAD: a human-in-the-loop agentic framework for explainable and prospective drug discovery",
+            "titleZh": "BEAD: a human-in-the-loop agentic framework for explainable and prospective drug discovery",
+            "url": "https://doi.org/10.3389/fchem.2026.2054526",
+            "publishedAt": "2026-12-21T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.3389/fchem.2026.2054526"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-21 收录/发布：BEAD: a human-in-the-loop agentic framework for explainable and prospective drug discovery",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：BEAD: a human-in-the-loop agentic framework for explainable and prospective drug discovery",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.3389/fchem.2026.2054526",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933872+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-burden-of-cancers-associated-with-and-attributable-to-human-papillomav",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Burden of cancers associated with and attributable to human papillomavirus in Chile: hospitalizations, deaths, and years of life lost in 2024",
+            "titleZh": "Burden of cancers associated with and attributable to human papillomavirus in Chile: hospitalizations, deaths, and years of life lost in 2024",
+            "url": "https://doi.org/10.3389/fpubh.2026.2042384",
+            "publishedAt": "2026-12-21T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.3389/fpubh.2026.2042384"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-21 收录/发布：Burden of cancers associated with and attributable to human papillomavirus in Chile: hospitalizations, deaths, and years of life lost in 2024",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Burden of cancers associated with and attributable to human papillomavirus in Chile: hospitalizations, deaths, and years of life lost in 2024",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.3389/fpubh.2026.2042384",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933905+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-fermentation-derived-ganoderma-sinense-mycelial-polysaccharides-as-fun",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Fermentation-Derived Ganoderma sinense Mycelial Polysaccharides as Functional Food Ingredients Modulate High-Fat Diet–Induced Inflammation and Gut Microbiota Dysbiosis in Mice",
+            "titleZh": "Fermentation-Derived Ganoderma sinense Mycelial Polysaccharides as Functional Food Ingredients Modulate High-Fat Diet–Induced Inflammation and Gut Microbiota Dysbiosis in Mice",
+            "url": "https://doi.org/10.1007/s11130-026-01595-w",
+            "publishedAt": "2026-12-21T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1007/s11130-026-01595-w"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-21 收录/发布：Fermentation-Derived Ganoderma sinense Mycelial Polysaccharides as Functional Food Ingredients Modulate High-Fat Diet–Induced Inflammation and Gut Microbiota Dysbiosis in Mice",
+            "evidence": {
+              "stage": "animal",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Fermentation-Derived Ganoderma sinense Mycelial Polysaccharides as Functional Food Ingredients Modulate High-Fat Diet–Induced Inflammation and Gut Microbiota Dysbiosis in Mice",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1007/s11130-026-01595-w",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933928+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-combination-of-d-dimer-and-albumin-as-a-novel-biomarker-for-predicting",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Combination of D-dimer and albumin as a novel biomarker for predicting progression to severe illness in children with bloodstream infection",
+            "titleZh": "Combination of D-dimer and albumin as a novel biomarker for predicting progression to severe illness in children with bloodstream infection",
+            "url": "https://doi.org/10.1186/s12887-026-08220-4",
+            "publishedAt": "2026-12-21T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.1186/s12887-026-08220-4"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-21 收录/发布：Combination of D-dimer and albumin as a novel biomarker for predicting progression to severe illness in children with bloodstream infection",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Combination of D-dimer and albumin as a novel biomarker for predicting progression to severe illness in children with bloodstream infection",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.1186/s12887-026-08220-4",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933955+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "crossref-patient-specific-instruments-improve-osteotomy-precision-compared-with",
+            "sourceId": "crossref",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Patient-Specific Instruments Improve Osteotomy Precision Compared with the Conventional Technique in Long-Bone Tumor Resection: A Retrospective Cohort Study",
+            "titleZh": "Patient-Specific Instruments Improve Osteotomy Precision Compared with the Conventional Technique in Long-Bone Tumor Resection: A Retrospective Cohort Study",
+            "url": "https://doi.org/10.21203/rs.3.rs-11789897/v1",
+            "publishedAt": "2026-12-21T00:00:00+00:00",
+            "identifiers": {
+              "doi": "10.21203/rs.3.rs-11789897/v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "crossref 在 2026-12-21 收录/发布：Patient-Specific Instruments Improve Osteotomy Precision Compared with the Conventional Technique in Long-Bone Tumor Resection: A Retrospective Cohort Study",
+            "evidence": {
+              "stage": "human-observational",
+              "quality": "moderate"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.2,
+              "novelty": 9.2,
+              "actionability": 7.6
+            },
+            "significance": "从机制、模型和证据阶段判断其是否能转化为延衰指标、实验设计或证据缺口：Patient-Specific Instruments Improve Osteotomy Precision Compared with the Conventional Technique in Long-Bone Tumor Resection: A Retrospective Cohort Study",
+            "recommendedAction": "阅读原文摘要和方法，优先提取机制轴、模型类型、人体相关性和下一步验证缺口。",
+            "provenance": [
+              {
+                "sourceId": "crossref",
+                "url": "https://doi.org/10.21203/rs.3.rs-11789897/v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.934057+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": [
+              "academic-frontier"
+            ]
+          },
+          {
+            "id": "clinicaltrials-gov-screening-coronary-artery-disease-using-artificial-intelligence-in-non",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "health-food-competitors"
+            ],
+            "primaryModuleId": "health-food-competitors",
+            "titleOriginal": "Screening Coronary Artery Disease Using artiFicial intelligencE in Non-contrast Computed Tomography",
+            "titleZh": "Screening Coronary Artery Disease Using artiFicial intelligencE in Non-contrast Computed Tomography",
+            "url": "https://clinicaltrials.gov/study/NCT06438393",
+            "publishedAt": "2026-12-17T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT06438393"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-17 收录/发布：Screening Coronary Artery Disease Using artiFicial intelligencE in Non-contrast Computed Tomography",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.9,
+              "actionability": 8.4
+            },
+            "significance": "更新企业/品牌池，记录产品、原料、功效宣称、证据与渠道动作：Screening Coronary Artery Disease Using artiFicial intelligencE in Non-contrast Computed Tomography",
+            "recommendedAction": "更新企业档案，记录品牌、产品、成分、功效宣称、证据等级和商业动作。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT06438393",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.935397+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "pubmed-pan-cysteine-cathepsin-inhibition-aggravates-adenine-induced-nephropat",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Pan‑cysteine cathepsin inhibition aggravates adenine‑induced nephropathy and is associated with lysosomal dysfunction and tubular incipient senescence: Evidence from experimental models.",
+            "titleZh": "Pan‑cysteine cathepsin inhibition aggravates adenine‑induced nephropathy and is associated with lysosomal dysfunction and tubular incipient senescence: Evidence from experimental models.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43209146/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43209146"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Feb 收录/发布：Pan‑cysteine cathepsin inhibition aggravates adenine‑induced nephropathy and is associated with lysosomal dysfunction and tubular incipient senescence: Evidence from experimental models.",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Pan‑cysteine cathepsin inhibition aggravates adenine‑induced nephropathy and is associated with lysosomal dysfunction and tubular incipient senescence: Evidence from experimental models.",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43209146/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.934421+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "pubmed-scenario-based-prioritization-of-conservative-intrapartum-management-f",
+            "sourceId": "pubmed",
+            "sourceKind": "research",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Scenario-based prioritization of conservative intrapartum management for abnormal cardiotocography: a narrative review.",
+            "titleZh": "Scenario-based prioritization of conservative intrapartum management for abnormal cardiotocography: a narrative review.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43218147/",
+            "publishedAt": "2027-01-01T00:00:00+00:00",
+            "identifiers": {
+              "pmid": "43218147"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "pubmed 在 2027-Dec 收录/发布：Scenario-based prioritization of conservative intrapartum management for abnormal cardiotocography: a narrative review.",
+            "evidence": {
+              "stage": "unclassified",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "primary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.8,
+              "novelty": 9.5,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Scenario-based prioritization of conservative intrapartum management for abnormal cardiotocography: a narrative review.",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "pubmed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43218147/",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.935370+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-the-impact-of-diabetes-remission-on-aging",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "The Impact of Diabetes Remission on Aging",
+            "titleZh": "The Impact of Diabetes Remission on Aging",
+            "url": "https://clinicaltrials.gov/study/NCT07736040",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07736040"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-09 收录/发布：The Impact of Diabetes Remission on Aging",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.4,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：The Impact of Diabetes Remission on Aging",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07736040",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.934801+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "clinicaltrials-gov-effect-of-wearable-device-supported-remote-supervised-home-based-exerc",
+            "sourceId": "clinicaltrials-gov",
+            "sourceKind": "clinical-registry",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Effect of Wearable Device-Supported Remote Supervised Home-Based Exercise Prehabilitation on Functional Capacity in Patients With Resectable Esophageal Squamous Cell Carcinoma Undergoing Neoadjuvant Chemoimmunotherapy",
+            "titleZh": "Effect of Wearable Device-Supported Remote Supervised Home-Based Exercise Prehabilitation on Functional Capacity in Patients With Resectable Esophageal Squamous Cell Carcinoma Undergoing Neoadjuvant Chemoimmunotherapy",
+            "url": "https://clinicaltrials.gov/study/NCT07983638",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "identifiers": {
+              "nctId": "NCT07983638"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "clinicaltrials-gov 在 2026-12-09 收录/发布：Effect of Wearable Device-Supported Remote Supervised Home-Based Exercise Prehabilitation on Functional Capacity in Patients With Resectable Esophageal Squamous Cell Carcinoma Undergoing Neoadjuvant Chemoimmunotherapy",
+            "evidence": {
+              "stage": "human-intervention",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "official",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 8.0,
+              "novelty": 8.4,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Effect of Wearable Device-Supported Remote Supervised Home-Based Exercise Prehabilitation on Functional Capacity in Patients With Resectable Esophageal Squamous Cell Carcinoma Undergoing Neoadjuvant Chemoimmunotherapy",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "clinicaltrials-gov",
+                "url": "https://clinicaltrials.gov/study/NCT07983638",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.935269+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-modeling-unseen-data-with-structural-curvature-decomposition-generates",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+            "titleZh": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+            "url": "http://arxiv.org/abs/2612.31348v1",
+            "publishedAt": "2026-12-18T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.31348v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-18 收录/发布：Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.31348v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933973+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-one-bond-away-in-silico-training-spectra-turn-de-novo-structure-eluci",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+            "titleZh": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+            "url": "http://arxiv.org/abs/2612.31335v1",
+            "publishedAt": "2026-12-18T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.31335v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-18 收录/发布：One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.31335v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.933988+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-pairwise-encounter-rates-between-range-resident-animals-with-interdepe",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Pairwise encounter rates between range-resident animals with interdependent movement",
+            "titleZh": "Pairwise encounter rates between range-resident animals with interdependent movement",
+            "url": "http://arxiv.org/abs/2612.31318v1",
+            "publishedAt": "2026-12-18T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.31318v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-18 收录/发布：Pairwise encounter rates between range-resident animals with interdependent movement",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Pairwise encounter rates between range-resident animals with interdependent movement",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.31318v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.934002+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          },
+          {
+            "id": "arxiv-topology-of-spatiotemporal-trajectories",
+            "sourceId": "arxiv",
+            "sourceKind": "preprint",
+            "moduleIds": [
+              "ai-applications"
+            ],
+            "primaryModuleId": "ai-applications",
+            "titleOriginal": "Topology of spatiotemporal trajectories",
+            "titleZh": "Topology of spatiotemporal trajectories",
+            "url": "http://arxiv.org/abs/2612.31211v1",
+            "publishedAt": "2026-12-18T00:00:00+00:00",
+            "identifiers": {
+              "arxivId": "2612.31211v1"
+            },
+            "verified": true,
+            "verificationMode": "automated_source_date_link_gate",
+            "fact": "arxiv 在 2026-12-18 收录/发布：Topology of spatiotemporal trajectories",
+            "evidence": {
+              "stage": "computational",
+              "quality": "low"
+            },
+            "sourceAssessment": {
+              "credibility": "secondary",
+              "impact": "medium"
+            },
+            "scoreComponents": {
+              "strategicRelevance": 8.8,
+              "credibility": 6.8,
+              "novelty": 9.0,
+              "actionability": 8.4
+            },
+            "significance": "判断其属于AI产业平台、产品工具、访谈信号还是抗衰模型，并记录可复用能力：Topology of spatiotemporal trajectories",
+            "recommendedAction": "区分AI产业应用与AI抗衰研究，记录公司/平台、模型能力、访谈观点和可落地场景。",
+            "provenance": [
+              {
+                "sourceId": "arxiv",
+                "url": "http://arxiv.org/abs/2612.31211v1",
+                "trust": "automated-trusted-source",
+                "contentScope": "metadata-record",
+                "checkedAt": "2026-12-21T07:41:04.934017+00:00"
+              }
+            ],
+            "tags": {
+              "mechanisms": [],
+              "ingredients": [],
+              "competitors": [],
+              "applicants": [],
+              "statuses": [
+                "自动发布",
+                "待阅读"
+              ]
+            },
+            "relatedModuleIds": []
+          }
+        ],
+        "topItemIds": [
+          "pubmed-pan-cysteine-cathepsin-inhibition-aggravates-adenine-induced-nephropat",
+          "pubmed-scenario-based-prioritization-of-conservative-intrapartum-management-f",
+          "pubmed-β-methylamino-l-alanine-bmaa-induces-a-pre-senescent-state-in-human",
+          "pubmed-epigenetic-remodeling-by-exercise-dna-methylation-histone-modificati",
+          "clinicaltrials-gov-screening-coronary-artery-disease-using-artificial-intelligence-in-non",
+          "crossref-mitochondria-associated-endoplasmic-reticulum-membranes-mams-molecu",
+          "crossref-bead-a-human-in-the-loop-agentic-framework-for-explainable-and-prospe",
+          "crossref-burden-of-cancers-associated-with-and-attributable-to-human-papillomav",
+          "crossref-fermentation-derived-ganoderma-sinense-mycelial-polysaccharides-as-fun",
+          "crossref-combination-of-d-dimer-and-albumin-as-a-novel-biomarker-for-predicting"
+        ],
+        "coverage": [
+          {
+            "sourceId": "automated-weekly-pipeline",
+            "status": "ok",
+            "attempts": 1,
+            "checkedAt": "2026-12-21T07:41:04.920276+00:00",
+            "itemCount": 17,
+            "recordErrors": 0,
+            "pageErrors": 0,
+            "recencyWindowDays": 14
+          }
+        ],
+        "publishedAt": "2026-12-21T07:41:04.920276+00:00"
       }
     }
   ]

@@ -393,6 +393,23 @@
         "health-food-competitors": 2,
         "food-ingredients": 5
       }
+    },
+    {
+      "week": "2026-W52",
+      "itemCount": 17,
+      "moduleCounts": {
+        "academic-frontier": 2,
+        "industry-progress": 0,
+        "health-food-competitors": 1,
+        "food-ingredients": 0,
+        "ai-applications": 14
+      },
+      "belowMinimum": {
+        "academic-frontier": 3,
+        "industry-progress": 5,
+        "health-food-competitors": 4,
+        "food-ingredients": 5
+      }
     }
   ]
 }
